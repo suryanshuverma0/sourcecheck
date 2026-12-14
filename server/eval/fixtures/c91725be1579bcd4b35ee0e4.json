@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=gut%5Bti%5D+AND+microbiome%5Bti%5D+AND+diversity%5Bti%5D+AND+predicts%5Bti%5D+AND+response%5Bti%5D+AND+cognitive%5Bti%5D+AND+behavioural%5Bti%5D+AND+therapy%5Bti%5D+AND+adolescent%5Bti%5D+AND+depression%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D327FE8A7B14FB500004457422B7157.1.1.m_1",
+  "ncbi-sid": "84D58537C8CDA3CC_EDDDSID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "2",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIwIiwicmV0bWF4IjoiMCIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6W10sInRyYW5zbGF0aW9uc2V0IjpbXSwicXVlcnl0cmFuc2xhdGlvbiI6IlwiZ3V0XCJbVGl0bGVdIEFORCBcIm1pY3JvYmlvbWVcIltUaXRsZV0gQU5EIFwiZGl2ZXJzaXR5XCJbVGl0bGVdIEFORCBcInByZWRpY3RzXCJbVGl0bGVdIEFORCBcInJlc3BvbnNlXCJbVGl0bGVdIEFORCBcImNvZ25pdGl2ZVwiW1RpdGxlXSBBTkQgXCJiZWhhdmlvdXJhbFwiW1RpdGxlXSBBTkQgXCJ0aGVyYXB5XCJbVGl0bGVdIEFORCBcImFkb2xlc2NlbnRcIltUaXRsZV0gQU5EIFwiZGVwcmVzc2lvblwiW1RpdGxlXSIsIndhcm5pbmdsaXN0Ijp7InBocmFzZXNpZ25vcmVkIjpbXSwicXVvdGVkcGhyYXNlc25vdGZvdW5kIjpbXSwib3V0cHV0bWVzc2FnZXMiOlsiTm8gaXRlbXMgZm91bmQuIl19fX0K"
+}

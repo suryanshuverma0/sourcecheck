@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=bert%5Bti%5D+AND+pre%5Bti%5D+AND+training%5Bti%5D+AND+deep%5Bti%5D+AND+bidirectional%5Bti%5D+AND+transformers%5Bti%5D+AND+language%5Bti%5D+AND+understanding%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D34FAD3156CB1F5000027704AE0E3FA.1.1.m_1",
+  "ncbi-sid": "161E8E7E0D12768D_D60ASID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "2",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIwIiwicmV0bWF4IjoiMCIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6W10sInRyYW5zbGF0aW9uc2V0IjpbXSwicXVlcnl0cmFuc2xhdGlvbiI6IlwiYmVydFwiW1RpdGxlXSBBTkQgXCJwcmVcIltUaXRsZV0gQU5EIFwidHJhaW5pbmdcIltUaXRsZV0gQU5EIFwiZGVlcFwiW1RpdGxlXSBBTkQgXCJiaWRpcmVjdGlvbmFsXCJbVGl0bGVdIEFORCBcInRyYW5zZm9ybWVyc1wiW1RpdGxlXSBBTkQgXCJsYW5ndWFnZVwiW1RpdGxlXSBBTkQgXCJ1bmRlcnN0YW5kaW5nXCJbVGl0bGVdIiwid2FybmluZ2xpc3QiOnsicGhyYXNlc2lnbm9yZWQiOltdLCJxdW90ZWRwaHJhc2Vzbm90Zm91bmQiOltdLCJvdXRwdXRtZXNzYWdlcyI6WyJObyBpdGVtcyBmb3VuZC4iXX19fQo="
+}

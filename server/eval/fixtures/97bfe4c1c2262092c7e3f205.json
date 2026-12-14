@@ -1,0 +1,28 @@
+{
+ "url": "https://api.openalex.org/works/doi:10.1086/225469?select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Cauthorships%2Cprimary_location%2Ctype%2Cis_retracted%2Copen_access%2Cbest_oa_location%2Cids%2Cbiblio%2Ccited_by_count",
+ "status": 200,
+ "headers": {
+  "access-control-allow-headers": "Accept, Accept-Language, Accept-Encoding, Authorization, Content-Type, X-OpenAlex-UI, X-Impersonate-User",
+  "access-control-allow-methods": "GET, HEAD, POST, PATCH, DELETE, OPTIONS",
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "Cache-Control, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Onetime-Remaining, X-RateLimit-Credits-Used, X-RateLimit-Credits-Required, X-RateLimit-Reset, X-RateLimit-Limit-USD, X-RateLimit-Remaining-USD, X-RateLimit-Prepaid-Remaining-USD, X-RateLimit-Cost-USD, X-RateLimit-Cost-Required-USD, Retry-After, Location, Content-Disposition, X-OpenAlex-UI-Token",
+  "cf-cache-status": "DYNAMIC",
+  "cf-ray": "a69f967ef83d24a6-KTM",
+  "content-type": "application/json",
+  "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+  "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=VAQcHWACQanDOr1ODTVEHHH%2B029qiND3Mu%2BTYxAOwbU%3D\\u0026sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add\\u0026ts=1797276257\"}],\"max_age\":3600}",
+  "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=VAQcHWACQanDOr1ODTVEHHH%2B029qiND3Mu%2BTYxAOwbU%3D&sid=c46efe9b-d3d2-4a0c-8c76-bfafa16c5add&ts=1797276257\"",
+  "server": "cloudflare",
+  "via": "2.0 heroku-router",
+  "x-ratelimit-cost-usd": "0",
+  "x-ratelimit-credits-used": "0",
+  "x-ratelimit-limit": "1000",
+  "x-ratelimit-limit-usd": "0.1",
+  "x-ratelimit-onetime-remaining": "0",
+  "x-ratelimit-prepaid-remaining-usd": "0",
+  "x-ratelimit-remaining": "900",
+  "x-ratelimit-remaining-usd": "0.09",
+  "x-ratelimit-reset": "16543"
+ },
+ "bodyBase64": "eyJpZCI6Imh0dHBzOi8vb3BlbmFsZXgub3JnL1cyMTA5NDY5OTUxIiwiZG9pIjoiaHR0cHM6Ly9kb2kub3JnLzEwLjEwODYvMjI1NDY5IiwidGl0bGUiOiJUaGUgU3RyZW5ndGggb2YgV2VhayBUaWVzIiwiZGlzcGxheV9uYW1lIjoiVGhlIFN0cmVuZ3RoIG9mIFdlYWsgVGllcyIsInB1YmxpY2F0aW9uX3llYXIiOjE5NzMsInB1YmxpY2F0aW9uX2RhdGUiOiIxOTczLTA1LTAxIiwiYXV0aG9yc2hpcHMiOlt7ImF1dGhvcl9wb3NpdGlvbiI6ImZpcnN0IiwiYXV0aG9yIjp7ImlkIjoiaHR0cHM6Ly9vcGVuYWxleC5vcmcvQTUwMzU1NDkzNDciLCJkaXNwbGF5X25hbWUiOiJNYXJrIFMuIEdyYW5vdmV0dGVyIiwidHlwZSI6bnVsbCwib3JjaWQiOm51bGwsIm9ic2VydmVkX29yY2lkcyI6W119LCJhY3RlZF9vbl9iZWhhbGZfb2YiOltdLCJpbnN0aXR1dGlvbnMiOlt7ImlkIjoiaHR0cHM6Ly9vcGVuYWxleC5vcmcvSTE0NTMxMTk0OCIsImRpc3BsYXlfbmFtZSI6IkpvaG5zIEhvcGtpbnMgVW5pdmVyc2l0eSIsInJvciI6Imh0dHBzOi8vcm9yLm9yZy8wMHphNTNoOTUiLCJjb3VudHJ5X2NvZGUiOiJVUyIsInR5cGUiOiJlZHVjYXRpb24iLCJsaW5lYWdlIjpbImh0dHBzOi8vb3BlbmFsZXgub3JnL0kxNDUzMTE5NDgiXX1dLCJjb3VudHJpZXMiOlsiVVMiXSwiaXNfY29ycmVzcG9uZGluZyI6dHJ1ZSwiY29udHJpYnV0b3Jfcm9sZXMiOltdLCJyYXdfYXV0aG9yX25hbWUiOiJNYXJrIFMuIEdyYW5vdmV0dGVyIiwicmF3X2FmZmlsaWF0aW9uX3N0cmluZ3MiOlsiSm9obnMgSG9wa2lucyBVbml2ZXJzaXR5ICgiXSwicmF3X29yY2lkIjpudWxsLCJhZmZpbGlhdGlvbnMiOlt7InJhd19hZmZpbGlhdGlvbl9zdHJpbmciOiJKb2hucyBIb3BraW5zIFVuaXZlcnNpdHkgKCIsImluc3RpdHV0aW9uX2lkcyI6WyJodHRwczovL29wZW5hbGV4Lm9yZy9JMTQ1MzExOTQ4Il19XX1dLCJwcmltYXJ5X2xvY2F0aW9uIjp7ImlkIjoiZG9pOjEwLjEwODYvMjI1NDY5IiwiZG9pIjoiaHR0cHM6Ly9kb2kub3JnLzEwLjEwODYvMjI1NDY5IiwiaXNfb2EiOmZhbHNlLCJsYW5kaW5nX3BhZ2VfdXJsIjoiaHR0cHM6Ly9kb2kub3JnLzEwLjEwODYvMjI1NDY5IiwicGRmX3VybCI6bnVsbCwic291cmNlIjp7ImlkIjoiaHR0cHM6Ly9vcGVuYWxleC5vcmcvUzEyMjQ3MTUxNiIsImRpc3BsYXlfbmFtZSI6IkFtZXJpY2FuIEpvdXJuYWwgb2YgU29jaW9sb2d5IiwiaXNzbl9sIjoiMDAwMi05NjAyIiwiaXNzbiI6WyIwMDAyLTk2MDIiLCIxNTM3LTUzOTAiXSwiaXNfb2EiOmZhbHNlLCJpc19pbl9kb2FqIjpmYWxzZSwiaXNfY29yZSI6dHJ1ZSwiaXNfc3VzcGVjdGVkX2hpamFja2VkIjpmYWxzZSwibGlzdGVkX2luIjpbImFiZGMtYS1zdGFyIiwiYW52dXItY2xhc3MtYSIsImFudnVyLXNjaWVudGlmaWMiLCJjd3RzLWNvcmUiLCJmbmVnZS0xIiwianVmby0zIiwibm9yd2F5LTIiLCJwb2xhbmQtMjAwIiwicnVzc2lhLXdoaXRlLWxpc3QtMSIsInZhYmItc2h3Il0sImhvc3Rfb3JnYW5pemF0aW9uIjoiaHR0cHM6Ly9vcGVuYWxleC5vcmcvUDQzMTAzMTU2NzIiLCJob3N0X29yZ2FuaXphdGlvbl9uYW1lIjoiVW5pdmVyc2l0eSBvZiBDaGljYWdvIFByZXNzIiwiaG9zdF9vcmdhbml6YXRpb25fbGluZWFnZSI6WyJodHRwczovL29wZW5hbGV4Lm9yZy9QNDMxMDMxNTY3MiIsImh0dHBzOi8vb3BlbmFsZXgub3JnL1A0MzEwMzE1NjkwIl0sImhvc3Rfb3JnYW5pemF0aW9uX2xpbmVhZ2VfbmFtZXMiOlsiVW5pdmVyc2l0eSBvZiBDaGljYWdvIFByZXNzIiwiVW5pdmVyc2l0eSBvZiBDaGljYWdvIl0sInR5cGUiOiJqb3VybmFsIn0sImxpY2Vuc2UiOm51bGwsImxpY2Vuc2VfaWQiOm51bGwsInZlcnNpb24iOiJwdWJsaXNoZWRWZXJzaW9uIiwiaXNfYWNjZXB0ZWQiOnRydWUsImlzX3B1Ymxpc2hlZCI6dHJ1ZSwicmF3X3NvdXJjZV9uYW1lIjoiQW1lcmljYW4gSm91cm5hbCBvZiBTb2Npb2xvZ3kiLCJyYXdfdHlwZSI6ImpvdXJuYWwtYXJ0aWNsZSJ9LCJ0eXBlIjoiYXJ0aWNsZSIsImlzX3JldHJhY3RlZCI6ZmFsc2UsIm9wZW5fYWNjZXNzIjp7ImlzX29hIjpmYWxzZSwib2Ffc3RhdHVzIjoiY2xvc2VkIiwib2FfdXJsIjpudWxsLCJhbnlfcmVwb3NpdG9yeV9oYXNfZnVsbHRleHQiOmZhbHNlfSwiYmVzdF9vYV9sb2NhdGlvbiI6bnVsbCwiaWRzIjp7Im9wZW5hbGV4IjoiaHR0cHM6Ly9vcGVuYWxleC5vcmcvVzIxMDk0Njk5NTEiLCJkb2kiOiJodHRwczovL2RvaS5vcmcvMTAuMTA4Ni8yMjU0NjkiLCJtYWciOiIyMTA5NDY5OTUxIn0sImJpYmxpbyI6eyJ2b2x1bWUiOiI3OCIsImlzc3VlIjoiNiIsImZpcnN0X3BhZ2UiOiIxMzYwIiwibGFzdF9wYWdlIjoiMTM4MCJ9LCJjaXRlZF9ieV9jb3VudCI6NTU4MTB9Cg=="
+}

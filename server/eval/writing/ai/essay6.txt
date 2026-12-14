@@ -1,0 +1,15 @@
+# The Ethics of Genetic Engineering
+
+Genetic engineering gives humanity a capability once confined to science fiction: the power to read, edit, and rewrite the code of life. Tools such as CRISPR-Cas9 have made this power cheap, precise, and widely accessible. With that power comes a moral question no laboratory can answer alone: just because we can alter a genome, should we?
+
+The strongest case for genetic engineering rests on the relief of suffering. Gene therapies already treat sickle cell disease and some inherited blindness, with many more in trials. For families who have watched a child endure a preventable illness, the ethical argument is hard to dispute. Refusing a cure that exists, on abstract grounds, can itself be a moral failure. Many ethicists argue that genetic tools should be judged by the same standards of benefit and harm as any other treatment.
+
+Yet the line between treating disease and enhancing humans is less clear than it first appears. Somatic therapies, which alter an existing patient's cells, are generally treated like other medical interventions. Germline editing, which changes embryos and passes modifications to future generations, raises far heavier concerns. Errors could spread through a population that never consented. Irreversible changes to the human gene pool cannot be recalled if they prove harmful. And the temptation to select for traits such as height, intelligence, or appearance risks deepening social inequality, creating a world where the wealthy purchase advantages for their children while others cannot.
+
+Justice is central here. Advanced genetic technologies are expensive, and history suggests that new medicine often reaches the privileged first. Without deliberate policy, genetic engineering could widen the gap between those who can afford an enhanced life and those who cannot. Some warn of a biological caste system; others argue the goal should be universal access rather than prohibition.
+
+Consent presents another challenge. Future generations cannot agree to modifications made before they are born. Critics say this violates their autonomy. Defenders reply that parents already make irreversible choices for children, from diet to education.
+
+Finally, there is the question of meaning. Some worry that engineering human traits diminishes the value of accepting nature, effort, and imperfection. Others find this concern overstated, noting that humans have always shaped their own lives through medicine, nutrition, and learning.
+
+A sound ethical framework, then, should neither reject genetic engineering outright nor embrace it without limits. It should distinguish therapy from enhancement, insist on rigorous safety testing, guarantee equitable access, and maintain broad public deliberation rather than leaving decisions to scientists or markets alone. The technology is powerful enough that our wisdom in governing it will matter as much as our skill in using it.

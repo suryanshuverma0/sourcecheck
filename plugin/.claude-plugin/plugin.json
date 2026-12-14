@@ -1,0 +1,60 @@
+{
+  "name": "sourcecheck",
+  "displayName": "SourceCheck",
+  "version": "1.0.0",
+  "description": "Check a document before you send or publish it: are its references real, do the cited sources actually say what you claim, are quotes and links right? Also proofreads, flags AI-writing patterns with evidence (never a made-up score) and reads a Word file's editing history. Read-only; no API keys.",
+  "author": {
+    "name": "suryanshuverma",
+    "email": "suryanshuverma.dev@gmail.com",
+    "url": "https://github.com/suryanshuverma0"
+  },
+  "homepage": "https://github.com/suryanshuverma0/sourcecheck",
+  "repository": "https://github.com/suryanshuverma0/sourcecheck",
+  "documentationUrl": "https://github.com/suryanshuverma0/sourcecheck#readme",
+  "supportUrl": "https://github.com/suryanshuverma0/sourcecheck/issues",
+  "privacyPolicyUrl": "https://github.com/suryanshuverma0/sourcecheck/blob/main/plugin/README.md#privacy",
+  "license": "MIT",
+  "keywords": [
+    "citations",
+    "references",
+    "fact-checking",
+    "claim-verification",
+    "retractions",
+    "proofreading",
+    "ai-writing",
+    "academic-integrity",
+    "research",
+    "crossref"
+  ],
+  "userConfig": {
+    "contact_email": {
+      "type": "string",
+      "title": "Contact email (optional)",
+      "description": "Sent to Crossref, NCBI and Unpaywall with each lookup, as their usage policies ask. Leave empty to use the SourceCheck maintainer's address.",
+      "required": false
+    },
+    "openalex_api_key": {
+      "type": "string",
+      "title": "OpenAlex API key (optional)",
+      "description": "A free key from openalex.org raises OpenAlex's daily lookup budget tenfold. Without one, OpenAlex fallback searches are limited to roughly 100 a day per network.",
+      "required": false,
+      "sensitive": true
+    },
+    "cache": {
+      "type": "boolean",
+      "title": "Cache lookups",
+      "description": "Keep public database responses on this computer for up to 7 days so repeat checks are faster and lighter on the APIs. Your documents are never cached.",
+      "required": false,
+      "default": true
+    }
+  },
+  "network": {
+    "hosts": [
+      "api.crossref.org",
+      "api.openalex.org",
+      "eutils.ncbi.nlm.nih.gov",
+      "www.ebi.ac.uk",
+      "api.unpaywall.org"
+    ]
+  }
+}

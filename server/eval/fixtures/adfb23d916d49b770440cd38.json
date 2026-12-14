@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=molecular%5Bti%5D+AND+structure%5Bti%5D+AND+nucleic%5Bti%5D+AND+acids%5Bti%5D+AND+structure%5Bti%5D+AND+deoxyribose%5Bti%5D+AND+nucleic%5Bti%5D+AND+acid%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D333B112E34ADB50000336E40FC9F36.1.1.m_1",
+  "ncbi-sid": "F10FE73E0A018046_B17ASID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "1",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiI4IiwicmV0bWF4IjoiNSIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6WyIxNzgwNDk2NSIsIjEyOTExMDI3IiwiMTI2NjgzNDciLCIxMjY2NzAyOSIsIjc2MjU2ODgiXSwidHJhbnNsYXRpb25zZXQiOltdLCJxdWVyeXRyYW5zbGF0aW9uIjoiXCJtb2xlY3VsYXJcIltUaXRsZV0gQU5EIFwic3RydWN0dXJlXCJbVGl0bGVdIEFORCBcIm51Y2xlaWNcIltUaXRsZV0gQU5EIFwiYWNpZHNcIltUaXRsZV0gQU5EIFwic3RydWN0dXJlXCJbVGl0bGVdIEFORCBcImRlb3h5cmlib3NlXCJbVGl0bGVdIEFORCBcIm51Y2xlaWNcIltUaXRsZV0gQU5EIFwiYWNpZFwiW1RpdGxlXSJ9fQo="
+}

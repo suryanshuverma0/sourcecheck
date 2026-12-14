@@ -1,0 +1,61 @@
+{
+  "name": "sourcecheck-mcp",
+  "version": "1.0.0",
+  "description": "MCP server that checks citations, retractions, links and quotes against Crossref, OpenAlex, PubMed and Europe PMC. Read-only, deterministic, no LLM calls.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "sourcecheck-mcp": "dist/index.js"
+  },
+  "main": "dist/server.js",
+  "files": [
+    "dist",
+    "styles",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.12"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "test": "vitest run",
+    "check": "tsc --noEmit -p . && vitest run && tsx eval/run.ts",
+    "eval": "tsx eval/run.ts",
+    "smoke": "tsx scripts/smoke.ts",
+    "start": "node dist/index.js",
+    "eval:writing": "tsx eval/writing.ts"
+  },
+  "dependencies": {
+    "@citation-js/core": "0.9.0",
+    "@citation-js/plugin-bibtex": "0.9.0",
+    "@citation-js/plugin-csl": "0.9.0",
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.5.0",
+    "fastest-levenshtein": "1.0.16",
+    "jszip": "3.10.2",
+    "mammoth": "1.13.1",
+    "undici": "8.14.1",
+    "unpdf": "3.1.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.5.0",
+    "@types/node": "26.6.12",
+    "@types/pdfkit": "0.17.7",
+    "docx": "9.16.2",
+    "pdfkit": "0.21.0",
+    "tsx": "4.23.16",
+    "typescript": "7.0.2",
+    "vitest": "5.1.2"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/suryanshuverma0/sourcecheck.git",
+    "directory": "server"
+  },
+  "homepage": "https://github.com/suryanshuverma0/sourcecheck#readme",
+  "bugs": {
+    "url": "https://github.com/suryanshuverma0/sourcecheck/issues"
+  }
+}

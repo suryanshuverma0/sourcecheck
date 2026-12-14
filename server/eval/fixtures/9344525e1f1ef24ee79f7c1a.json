@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=prospect%5Bti%5D+AND+theory%5Bti%5D+AND+analysis%5Bti%5D+AND+decision%5Bti%5D+AND+under%5Bti%5D+AND+risk%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D333B112E34ADB50000636E557E07A9.1.1.m_1",
+  "ncbi-sid": "70E98B0C9B52C76E_B572SID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "2",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIwIiwicmV0bWF4IjoiMCIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6W10sInRyYW5zbGF0aW9uc2V0IjpbXSwicXVlcnl0cmFuc2xhdGlvbiI6IlwicHJvc3BlY3RcIltUaXRsZV0gQU5EIFwidGhlb3J5XCJbVGl0bGVdIEFORCBcImFuYWx5c2lzXCJbVGl0bGVdIEFORCBcImRlY2lzaW9uXCJbVGl0bGVdIEFORCBcInVuZGVyXCJbVGl0bGVdIEFORCBcInJpc2tcIltUaXRsZV0iLCJ3YXJuaW5nbGlzdCI6eyJwaHJhc2VzaWdub3JlZCI6W10sInF1b3RlZHBocmFzZXNub3Rmb3VuZCI6W10sIm91dHB1dG1lc3NhZ2VzIjpbIk5vIGl0ZW1zIGZvdW5kLiJdfX19Cg=="
+}

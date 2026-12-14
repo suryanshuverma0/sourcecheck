@@ -1,0 +1,13 @@
+{
+  "name": "sourcecheck",
+  "owner": { "name": "suryanshuverma", "email": "suryanshuverma.dev@gmail.com" },
+  "metadata": { "description": "SourceCheck: verify the citations, quotes and links in a document." },
+  "plugins": [
+    {
+      "name": "sourcecheck",
+      "source": "./plugin",
+      "description": "Check that the citations, quotes and links in a document are real before you send or publish it.",
+      "version": "1.0.0"
+    }
+  ]
+}

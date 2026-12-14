@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tgz
+.cache/
+.DS_Store
+.env
+.env.*
+examples/reports/*.jsonl
+examples/reports/*.err

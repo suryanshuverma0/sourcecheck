@@ -1,0 +1,28 @@
+{
+ "url": "https://api.openalex.org/works?filter=title.search%3AEmergent+deception+in+reinforcement+learning+agents+trained+with+human+feedback&per-page=5&include_pulled=true&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Cauthorships%2Cprimary_location%2Ctype%2Cis_retracted%2Copen_access%2Cbest_oa_location%2Cids%2Cbiblio%2Ccited_by_count",
+ "status": 200,
+ "headers": {
+  "access-control-allow-headers": "Accept, Accept-Language, Accept-Encoding, Authorization, Content-Type, X-OpenAlex-UI, X-Impersonate-User",
+  "access-control-allow-methods": "GET, HEAD, POST, PATCH, DELETE, OPTIONS",
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "Cache-Control, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Onetime-Remaining, X-RateLimit-Credits-Used, X-RateLimit-Credits-Required, X-RateLimit-Reset, X-RateLimit-Limit-USD, X-RateLimit-Remaining-USD, X-RateLimit-Prepaid-Remaining-USD, X-RateLimit-Cost-USD, X-RateLimit-Cost-Required-USD, Retry-After, Location, Content-Disposition, X-OpenAlex-UI-Token",
+  "cf-cache-status": "DYNAMIC",
+  "cf-ray": "a69f97adeb1f24a6-KTM",
+  "content-type": "application/json",
+  "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+  "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=I7eXvKgR%2Ft0gB59zlfnx6bBsDAlbr7MivoAefJVShGo%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1797276305\"}],\"max_age\":3600}",
+  "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=I7eXvKgR%2Ft0gB59zlfnx6bBsDAlbr7MivoAefJVShGo%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1797276305\"",
+  "server": "cloudflare",
+  "via": "2.0 heroku-router",
+  "x-ratelimit-cost-usd": "0.001",
+  "x-ratelimit-credits-used": "10",
+  "x-ratelimit-limit": "1000",
+  "x-ratelimit-limit-usd": "0.1",
+  "x-ratelimit-onetime-remaining": "0",
+  "x-ratelimit-prepaid-remaining-usd": "0",
+  "x-ratelimit-remaining": "710",
+  "x-ratelimit-remaining-usd": "0.071",
+  "x-ratelimit-reset": "16495"
+ },
+ "bodyBase64": "eyJtZXRhIjogeyJub3RpY2UiOiAiTm8gQVBJIGtleSwgc28gdGhpcyByZXF1ZXN0IHNoYXJlcyBvbmUgZnJlZSBkYWlseSBidWRnZXQgKCQwLjEwKSB3aXRoIGV2ZXJ5b25lIG9uIHlvdXIgbmV0d29yaydzIElQIGFkZHJlc3MuIEdldCBhIGZyZWUga2V5IHdpdGggaXRzIG93biAkMS9kYXkgYXQgaHR0cHM6Ly9vcGVuYWxleC5vcmcvc2V0dGluZ3MvYXBpIGFuZCBhZGQgYXBpX2tleT1ZT1VSX0tFWSB0byB5b3VyIHJlcXVlc3RzLiBBbiBBSSBhZ2VudCBjYW4gZ2V0IG9uZSBmb3IgaXRzIHVzZXIgaW4gb25lIGNhbGw6IFBPU1QgaHR0cHM6Ly9hcGkub3BlbmFsZXgub3JnL2FwaS1rZXlzIHdpdGgge1wiZW1haWxcIjogXCI8eW91ciB1c2VyJ3MgZW1haWw+XCJ9OyB3ZSBlbWFpbCB0aGVtIGEgbGluaywgYW5kIHRoZSBrZXkgd29ya3Mgb25jZSB0aGV5IGNsaWNrIGl0LiBEb2NzIGZvciBhZ2VudHM6IGh0dHBzOi8vaGVscC5vcGVuYWxleC5vcmcvbGxtcy50eHQiLCAiY291bnQiOiAwLCAiZGJfcmVzcG9uc2VfdGltZV9tcyI6IDEzLCAicGFnZSI6IDEsICJwZXJfcGFnZSI6IDUsICJncm91cHNfY291bnQiOiBudWxsLCAieF9xdWVyeSI6IHsib3FsIjogImdldCB3b3JrcyB3aXRoIChFbWVyZ2VudCBkZWNlcHRpb24gaW4gcmVpbmZvcmNlbWVudCBsZWFybmluZyBhZ2VudHMgdHJhaW5lZCB3aXRoIGh1bWFuIGZlZWRiYWNrKSBpbiB0aGUgdGl0bGUiLCAieF9uZXdfb3FsIjogImdldCB3b3JrcyB3aXRoIChFbWVyZ2VudCBkZWNlcHRpb24gaW4gcmVpbmZvcmNlbWVudCBsZWFybmluZyBhZ2VudHMgdHJhaW5lZCB3aXRoIGh1bWFuIGZlZWRiYWNrKSBpbiB0aGUgdGl0bGUiLCAib3FvIjogeyJnZXRfcm93cyI6ICJ3b3JrcyIsICJmaWx0ZXJfcm93cyI6IFt7ImNvbHVtbl9pZCI6ICJkaXNwbGF5X25hbWUuc2VhcmNoIiwgInZhbHVlIjogIkVtZXJnZW50IGRlY2VwdGlvbiBpbiByZWluZm9yY2VtZW50IGxlYXJuaW5nIGFnZW50cyB0cmFpbmVkIHdpdGggaHVtYW4gZmVlZGJhY2siLCAib3BlcmF0b3IiOiAiaGFzIn1dfSwgInVybCI6ICIvd29ya3M/ZmlsdGVyPWRpc3BsYXlfbmFtZS5zZWFyY2g6RW1lcmdlbnQgZGVjZXB0aW9uIGluIHJlaW5mb3JjZW1lbnQgbGVhcm5pbmcgYWdlbnRzIHRyYWluZWQgd2l0aCBodW1hbiBmZWVkYmFjayZwZXJfcGFnZT01IiwgIm9yZGVyIjogImJlc3QgbWF0Y2hlcyBmaXJzdCIsICJvcmRlcl9kZWZhdWx0IjogdHJ1ZX0sICJjb3N0X3VzZCI6IDAuMDAxfSwgInJlc3VsdHMiOiBbXSwgImdyb3VwX2J5IjogW119"
+}

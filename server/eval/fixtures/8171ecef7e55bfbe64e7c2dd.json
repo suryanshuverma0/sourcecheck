@@ -1,0 +1,28 @@
+{
+ "url": "https://api.openalex.org/works?filter=title.search%3AMicroplastic+ingestion+alters+circadian+gene+expression+in+Atlantic+cod&per-page=5&include_pulled=true&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Cauthorships%2Cprimary_location%2Ctype%2Cis_retracted%2Copen_access%2Cbest_oa_location%2Cids%2Cbiblio%2Ccited_by_count",
+ "status": 200,
+ "headers": {
+  "access-control-allow-headers": "Accept, Accept-Language, Accept-Encoding, Authorization, Content-Type, X-OpenAlex-UI, X-Impersonate-User",
+  "access-control-allow-methods": "GET, HEAD, POST, PATCH, DELETE, OPTIONS",
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "Cache-Control, X-RateLimit-Limit, X-RateLimit-Remaining, X-RateLimit-Onetime-Remaining, X-RateLimit-Credits-Used, X-RateLimit-Credits-Required, X-RateLimit-Reset, X-RateLimit-Limit-USD, X-RateLimit-Remaining-USD, X-RateLimit-Prepaid-Remaining-USD, X-RateLimit-Cost-USD, X-RateLimit-Cost-Required-USD, Retry-After, Location, Content-Disposition, X-OpenAlex-UI-Token",
+  "cf-cache-status": "DYNAMIC",
+  "cf-ray": "a69f978bff7b24a6-KTM",
+  "content-type": "application/json",
+  "nel": "{\"report_to\":\"heroku-nel\",\"response_headers\":[\"Via\"],\"max_age\":3600,\"success_fraction\":0.01,\"failure_fraction\":0.1}",
+  "report-to": "{\"group\":\"heroku-nel\",\"endpoints\":[{\"url\":\"https://nel.heroku.com/reports?s=UJRgTKsWlHpO%2BmRZI7kW25W%2Fpy6fsZeeKcNROGUMuuw%3D\\u0026sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d\\u0026ts=1797276300\"}],\"max_age\":3600}",
+  "reporting-endpoints": "heroku-nel=\"https://nel.heroku.com/reports?s=UJRgTKsWlHpO%2BmRZI7kW25W%2Fpy6fsZeeKcNROGUMuuw%3D&sid=e11707d5-02a7-43ef-b45e-2cf4d2036f7d&ts=1797276300\"",
+  "server": "cloudflare",
+  "via": "2.0 heroku-router",
+  "x-ratelimit-cost-usd": "0.001",
+  "x-ratelimit-credits-used": "10",
+  "x-ratelimit-limit": "1000",
+  "x-ratelimit-limit-usd": "0.1",
+  "x-ratelimit-onetime-remaining": "0",
+  "x-ratelimit-prepaid-remaining-usd": "0",
+  "x-ratelimit-remaining": "750",
+  "x-ratelimit-remaining-usd": "0.075",
+  "x-ratelimit-reset": "16500"
+ },
+ "bodyBase64": "eyJtZXRhIjogeyJub3RpY2UiOiAiTm8gQVBJIGtleSwgc28gdGhpcyByZXF1ZXN0IHNoYXJlcyBvbmUgZnJlZSBkYWlseSBidWRnZXQgKCQwLjEwKSB3aXRoIGV2ZXJ5b25lIG9uIHlvdXIgbmV0d29yaydzIElQIGFkZHJlc3MuIEdldCBhIGZyZWUga2V5IHdpdGggaXRzIG93biAkMS9kYXkgYXQgaHR0cHM6Ly9vcGVuYWxleC5vcmcvc2V0dGluZ3MvYXBpIGFuZCBhZGQgYXBpX2tleT1ZT1VSX0tFWSB0byB5b3VyIHJlcXVlc3RzLiBBbiBBSSBhZ2VudCBjYW4gZ2V0IG9uZSBmb3IgaXRzIHVzZXIgaW4gb25lIGNhbGw6IFBPU1QgaHR0cHM6Ly9hcGkub3BlbmFsZXgub3JnL2FwaS1rZXlzIHdpdGgge1wiZW1haWxcIjogXCI8eW91ciB1c2VyJ3MgZW1haWw+XCJ9OyB3ZSBlbWFpbCB0aGVtIGEgbGluaywgYW5kIHRoZSBrZXkgd29ya3Mgb25jZSB0aGV5IGNsaWNrIGl0LiBEb2NzIGZvciBhZ2VudHM6IGh0dHBzOi8vaGVscC5vcGVuYWxleC5vcmcvbGxtcy50eHQiLCAiY291bnQiOiAwLCAiZGJfcmVzcG9uc2VfdGltZV9tcyI6IDIyLCAicGFnZSI6IDEsICJwZXJfcGFnZSI6IDUsICJncm91cHNfY291bnQiOiBudWxsLCAieF9xdWVyeSI6IHsib3FsIjogImdldCB3b3JrcyB3aXRoIChNaWNyb3BsYXN0aWMgaW5nZXN0aW9uIGFsdGVycyBjaXJjYWRpYW4gZ2VuZSBleHByZXNzaW9uIGluIEF0bGFudGljIGNvZCkgaW4gdGhlIHRpdGxlIiwgInhfbmV3X29xbCI6ICJnZXQgd29ya3Mgd2l0aCAoTWljcm9wbGFzdGljIGluZ2VzdGlvbiBhbHRlcnMgY2lyY2FkaWFuIGdlbmUgZXhwcmVzc2lvbiBpbiBBdGxhbnRpYyBjb2QpIGluIHRoZSB0aXRsZSIsICJvcW8iOiB7ImdldF9yb3dzIjogIndvcmtzIiwgImZpbHRlcl9yb3dzIjogW3siY29sdW1uX2lkIjogImRpc3BsYXlfbmFtZS5zZWFyY2giLCAidmFsdWUiOiAiTWljcm9wbGFzdGljIGluZ2VzdGlvbiBhbHRlcnMgY2lyY2FkaWFuIGdlbmUgZXhwcmVzc2lvbiBpbiBBdGxhbnRpYyBjb2QiLCAib3BlcmF0b3IiOiAiaGFzIn1dfSwgInVybCI6ICIvd29ya3M/ZmlsdGVyPWRpc3BsYXlfbmFtZS5zZWFyY2g6TWljcm9wbGFzdGljIGluZ2VzdGlvbiBhbHRlcnMgY2lyY2FkaWFuIGdlbmUgZXhwcmVzc2lvbiBpbiBBdGxhbnRpYyBjb2QmcGVyX3BhZ2U9NSIsICJvcmRlciI6ICJiZXN0IG1hdGNoZXMgZmlyc3QiLCAib3JkZXJfZGVmYXVsdCI6IHRydWV9LCAiY29zdF91c2QiOiAwLjAwMX0sICJyZXN1bHRzIjogW10sICJncm91cF9ieSI6IFtdfQ=="
+}

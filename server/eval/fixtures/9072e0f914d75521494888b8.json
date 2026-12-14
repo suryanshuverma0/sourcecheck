@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=sleep%5Bti%5D+AND+deprivation%5Bti%5D+AND+false%5Bti%5D+AND+memory%5Bti%5D+AND+formation%5Bti%5D+AND+eyewitness%5Bti%5D+AND+testimony%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D327FE8A7B14FB50000335764DEB6B8.1.1.m_1",
+  "ncbi-sid": "684CFA5B56E95FD3_184CSID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "2",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIwIiwicmV0bWF4IjoiMCIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6W10sInRyYW5zbGF0aW9uc2V0IjpbXSwicXVlcnl0cmFuc2xhdGlvbiI6Ilwic2xlZXBcIltUaXRsZV0gQU5EIFwiZGVwcml2YXRpb25cIltUaXRsZV0gQU5EIFwiZmFsc2VcIltUaXRsZV0gQU5EIFwibWVtb3J5XCJbVGl0bGVdIEFORCBcImZvcm1hdGlvblwiW1RpdGxlXSBBTkQgXCJleWV3aXRuZXNzXCJbVGl0bGVdIEFORCBcInRlc3RpbW9ueVwiW1RpdGxlXSIsIndhcm5pbmdsaXN0Ijp7InBocmFzZXNpZ25vcmVkIjpbXSwicXVvdGVkcGhyYXNlc25vdGZvdW5kIjpbXSwib3V0cHV0bWVzc2FnZXMiOlsiTm8gaXRlbXMgZm91bmQuIl19fX0K"
+}

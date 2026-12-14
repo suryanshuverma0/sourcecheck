@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=long%5Bti%5D+AND+short%5Bti%5D+AND+term%5Bti%5D+AND+memory%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D327FE8A7B14FB50000165712BA87BF.1.1.m_1",
+  "ncbi-sid": "C36B91031CB1DDD8_219ASID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "2",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIxMjUzIiwicmV0bWF4IjoiNSIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6WyI0MzE3NTU1MiIsIjQzMTczNDcxIiwiNDMxNzI2MjEiLCI0MzA5NzgzNSIsIjQzMDkyNzEyIl0sInRyYW5zbGF0aW9uc2V0IjpbXSwicXVlcnl0cmFuc2xhdGlvbiI6IlwibG9uZ1wiW1RpdGxlXSBBTkQgXCJzaG9ydFwiW1RpdGxlXSBBTkQgXCJ0ZXJtXCJbVGl0bGVdIEFORCBcIm1lbW9yeVwiW1RpdGxlXSJ9fQo="
+}

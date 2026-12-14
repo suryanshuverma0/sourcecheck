@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=long%5Bti%5D+AND+term%5Bti%5D+AND+cardiovascular%5Bti%5D+AND+outcomes%5Bti%5D+AND+intermittent%5Bti%5D+AND+fasting%5Bti%5D+AND+type%5Bti%5D+AND+diabetes%5Bti%5D+AND+year%5Bti%5D+AND+randomised%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D327FE8A7B14FB500005C57579ABC96.1.1.m_1",
+  "ncbi-sid": "728C5979EF208057_2EEDSID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "2",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIwIiwicmV0bWF4IjoiMCIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6W10sInRyYW5zbGF0aW9uc2V0IjpbXSwicXVlcnl0cmFuc2xhdGlvbiI6IlwibG9uZ1wiW1RpdGxlXSBBTkQgXCJ0ZXJtXCJbVGl0bGVdIEFORCBcImNhcmRpb3Zhc2N1bGFyXCJbVGl0bGVdIEFORCBcIm91dGNvbWVzXCJbVGl0bGVdIEFORCBcImludGVybWl0dGVudFwiW1RpdGxlXSBBTkQgXCJmYXN0aW5nXCJbVGl0bGVdIEFORCBcInR5cGVcIltUaXRsZV0gQU5EIFwiZGlhYmV0ZXNcIltUaXRsZV0gQU5EIFwieWVhclwiW1RpdGxlXSBBTkQgXCJyYW5kb21pc2VkXCJbVGl0bGVdIiwid2FybmluZ2xpc3QiOnsicGhyYXNlc2lnbm9yZWQiOltdLCJxdW90ZWRwaHJhc2Vzbm90Zm91bmQiOltdLCJvdXRwdXRtZXNzYWdlcyI6WyJObyBpdGVtcyBmb3VuZC4iXX19fQo="
+}

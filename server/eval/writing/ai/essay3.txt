@@ -1,0 +1,15 @@
+# The History of the Printing Press
+
+For most of human history, books were copied by hand. Scribes in monasteries and scriptoria laboriously reproduced texts, a process so slow and costly that written knowledge remained the possession of a privileged few. Errors crept in with every copy, and a single manuscript could take months or years to finish. A faster method was overdue, and the one that arrived in the fifteenth century transformed civilization.
+
+Long before Europe, East Asia had developed printing technologies. Chinese artisans carved text into wooden blocks as early as the seventh century, and the Diamond Sutra, printed in 868, is the oldest dated printed book known to survive. In the 1040s, Bi Sheng invented movable type from baked clay, though the technique spread slowly, since thousands of Chinese characters made it cumbersome.
+
+In Europe, printing emerged from a different context. Around 1440, Johannes Gutenberg, a goldsmith and inventor in Mainz, combined several existing ideas into a practical system. He used metal alloy type cast in reusable molds, an oil-based ink suited to metal, and an adapted screw press borrowed from wine and olive presses. Crucially, his alphabet had only a few dozen characters, making movable type efficient. His Bible, printed around 1455, was a technical and aesthetic triumph, and roughly fifty copies survive today.
+
+The press spread with remarkable speed. By 1500, printing shops operated in more than 200 European cities, and millions of volumes had been produced. Scholars could now compare texts with unprecedented consistency. The Renaissance and Reformation were shaped profoundly by this: Martin Luther's writings circulated widely, while classical works were recovered, edited, and distributed across borders.
+
+The consequences extended well beyond religion and scholarship. Printing standardized language, helping stabilize spelling and grammar across regions. It created new professions, such as editors, typesetters, and publishers, and eventually newspapers and popular literature. It also disrupted existing power, prompting governments and churches to adopt licensing, censorship, and lists of banned books.
+
+Printing also changed how people thought. Reading became more private, and fixed texts let readers check claims against sources and spot contradictions. Historian Elizabeth Eisenstein argued that this culture of comparison and critique helped underpin the scientific revolution.
+
+Gutenberg's invention did not arise in isolation, yet its combination of mechanical reproduction and standardized type created a new information ecosystem. Five centuries later, the printing press remains a reminder that a single technology can reshape who knows what, and who has the power to speak.

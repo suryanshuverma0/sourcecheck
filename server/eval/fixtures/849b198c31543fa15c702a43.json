@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=measuring%5Bti%5D+AND+inconsistency%5Bti%5D+AND+meta%5Bti%5D+AND+analyses%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D327FE8A7B14FB500002E571798E143.1.1.m_1",
+  "ncbi-sid": "FDB534380379192E_1B17SID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "1",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIxIiwicmV0bWF4IjoiMSIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6WyIxMjk1ODEyMCJdLCJ0cmFuc2xhdGlvbnNldCI6W10sInF1ZXJ5dHJhbnNsYXRpb24iOiJcIm1lYXN1cmluZ1wiW1RpdGxlXSBBTkQgXCJpbmNvbnNpc3RlbmN5XCJbVGl0bGVdIEFORCBcIm1ldGFcIltUaXRsZV0gQU5EIFwiYW5hbHlzZXNcIltUaXRsZV0ifX0K"
+}

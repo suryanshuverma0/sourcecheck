@@ -1,0 +1,23 @@
+{
+ "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi?db=pubmed&term=highly%5Bti%5D+AND+accurate%5Bti%5D+AND+protein%5Bti%5D+AND+structure%5Bti%5D+AND+prediction%5Bti%5D+AND+alphafold%5Bti%5D&retmax=5&retmode=json",
+ "status": 200,
+ "headers": {
+  "access-control-allow-origin": "*",
+  "access-control-expose-headers": "X-RateLimit-Limit,X-RateLimit-Remaining",
+  "alt-svc": "clear",
+  "cache-control": "private",
+  "content-security-policy": "upgrade-insecure-requests",
+  "content-type": "application/json; charset=UTF-8",
+  "ncbi-phid": "1D333B112E34ADB500005A6E691A711A.1.1.m_1",
+  "ncbi-sid": "65160139A8C01942_2558SID",
+  "referrer-policy": "origin-when-cross-origin",
+  "server": "Finatra",
+  "strict-transport-security": "max-age=31536000; includeSubDomains; preload",
+  "via": "1.1 google",
+  "x-ratelimit-limit": "3",
+  "x-ratelimit-remaining": "2",
+  "x-ua-compatible": "IE=Edge",
+  "x-xss-protection": "1; mode=block"
+ },
+ "bodyBase64": "eyJoZWFkZXIiOnsidHlwZSI6ImVzZWFyY2giLCJ2ZXJzaW9uIjoiMC4zIn0sImVzZWFyY2hyZXN1bHQiOnsiY291bnQiOiIxIiwicmV0bWF4IjoiMSIsInJldHN0YXJ0IjoiMCIsImlkbGlzdCI6WyIzNDI2NTg0NCJdLCJ0cmFuc2xhdGlvbnNldCI6W10sInF1ZXJ5dHJhbnNsYXRpb24iOiJcImhpZ2hseVwiW1RpdGxlXSBBTkQgXCJhY2N1cmF0ZVwiW1RpdGxlXSBBTkQgXCJwcm90ZWluXCJbVGl0bGVdIEFORCBcInN0cnVjdHVyZVwiW1RpdGxlXSBBTkQgXCJwcmVkaWN0aW9uXCJbVGl0bGVdIEFORCBcImFscGhhZm9sZFwiW1RpdGxlXSJ9fQo="
+}

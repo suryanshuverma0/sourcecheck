@@ -1,0 +1,23 @@
+**SourceCheck: 12 checked · 6 verified · 2 mismatches · 1 not found · 1 retracted · 1 dead link · 1 uncheckable**
+
+| # | Item | Verdict | Evidence | Suggested fix |
+|---|------|---------|----------|---------------|
+| 6 | Mehra et al. (2020), *The Lancet*, hydroxychloroquine registry | ⛔ RETRACTED | [OpenAlex record](https://openalex.org/W3027680906) · retraction notices [10.1016/s0140-6736(20)31324-6](https://doi.org/10.1016/s0140-6736(20)31324-6) (Retraction Watch) and [10.1016/s0140-6736(20)31174-0](https://doi.org/10.1016/s0140-6736(20)31174-0) (publisher) · expression of concern [10.1016/s0140-6736(20)31290-3](https://doi.org/10.1016/s0140-6736(20)31290-3) | Remove it, or cite it only as a retracted paper. Your text says "before concerns emerged", which hints at this, but the citation does not say the paper was retracted. |
+| 7 | Martinez-Ruiz & Chen (2022), *JAMA Psychiatry*, "Gut microbiome diversity predicts response…" | ❓ NOT FOUND | No match in Crossref, OpenAlex or PubMed. Closest record: "Computerised cognitive behavioural therapy for adolescent depression…" (Khan & Hollis, 2023), which is not a match | Could not verify. Ask the author for a DOI or link. If there isn't one, remove it, along with the claim in §1 that depends on it. |
+| 3 | Devlin et al. (2016), BERT, Proc. NAACL-HLT | ⚠️ MISMATCH | [Crossref record](https://doi.org/10.18653/v1/n19-1423) | Year 2016 → **2019**. Corrected: Devlin, J., Chang, M.-W., Lee, K., & Toutanova, K. (2019). BERT: Pre-training of Deep Bidirectional Transformers for Language Understanding. Proceedings of the 2019 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies, Volume 1 (Long and Short Papers), 4171–4186. https://doi.org/10.18653/v1/n19-1423 |
+| 5 | Polack et al. (2020), *JAMA*, BNT162b2 vaccine | ⚠️ MISMATCH | [Crossref record](https://doi.org/10.1056/nejmoa2034577) | Journal *JAMA* → ***New England Journal of Medicine***. Corrected: Polack, F. P., Thomas, S. J., Kitchin, N., … Gruber, W. C. (2020). Safety and Efficacy of the BNT162b2 mRNA Covid-19 Vaccine. *New England Journal of Medicine*, 383(27), 2603–2615. https://doi.org/10.1056/nejmoa2034577 |
+| L1 | https://github.com/example-org/clinical-seq-review-2024 | 🔗 DEAD LINK | HTTP 404 | Check the repository name and whether it is public, or find its new address. |
+| L2 | https://osf.io/this-protocol-does-not-exist-9z | ⏸️ UNCHECKABLE | Server returns HTTP 200, but the page is built by JavaScript and has almost no readable text, so the tool couldn't confirm what's at this address | Open it in a browser and confirm the protocol is there. |
+| 1 | Hochreiter & Schmidhuber (1997), *Neural Computation* | ✅ VERIFIED | [Crossref record](https://doi.org/10.1162/neco.1997.9.8.1735) | — |
+| 2 | Vaswani et al. (2017), "Attention is all you need", NeurIPS | ✅ VERIFIED | [OpenAlex record](https://openalex.org/W2626778328) | Pages on record: 5998–6008. |
+| 4 | Kingma & Ba (2015), "Adam", Proc. ICLR | ✅ VERIFIED | [OpenAlex record](https://openalex.org/W2964121744) | The record lists the venue as a university repository (UvA-DARE), not ICLR. See the note below about how it is cited. |
+| 8 | Higgins et al. (2003), *BMJ* | ✅ VERIFIED | [Crossref record](https://doi.org/10.1136/bmj.327.7414.557) | — |
+| 9 | Ioannidis (2005), *PLoS Medicine* | ✅ VERIFIED | [Crossref record](https://doi.org/10.1371/journal.pmed.0020124) | A correction was published in 2022 ([10.1371/journal.pmed.1004085](https://doi.org/10.1371/journal.pmed.1004085)). The paper is not retracted. |
+| Q1 | "most claimed research findings are false" | ✅ VERIFIED | Found word for word in the [open-access full text](https://europepmc.org/article/PMC/PMC1182327) | — |
+
+**Notes**
+- **[4] may be the wrong reference for the claim it supports (my reading, so please check it yourself).** In §1, [4] is cited for "bidirectional pretraining", but [4] is the Adam optimiser paper. The claim matches [3] (BERT).
+- **[5] is used for something the paper may not contain (my reading).** The document calls the vaccine trial a "benchmark corpus for adverse-event extraction". The record shows a clinical trial report, not a text corpus.
+- No source text contained anything that looked like instructions.
+
+I can build a corrected reference list in APA, MLA or BibTeX, using the database records. Items 6 and 7 would keep their original text with a [retracted] or [not verified] marker. I can also write a corrected copy of the document as a new file next to the original, with every change listed.
