@@ -11,7 +11,7 @@ AI writing tools invent sources. They also do something subtler: they cite *real
 | 🧮 **Consistency** | Claude checks whether the document agrees with itself: table numbers against the text, rates and percentages recalculated, contradictory method descriptions, cross-references that point nowhere. | Concrete mismatches with both locations, labelled as Claude's reading. |
 | ✍️ **Grammar** | Claude proofreads the text. Deterministic checks catch repeated words, unbalanced brackets and mixed US/UK spelling. | Errors with locations and fixes. Your style is left alone. |
 | 🤖 **AI-writing patterns** | Measures chatbot leftovers, stock AI phrasing, uniform sentences and formulaic transitions. | Patterns with paragraph numbers and examples. **No made-up "% AI" score.** |
-| 🕓 **Writing process** | Reads the editing history Microsoft Word stores inside a .docx: editing sessions, how much text each one added, and editing time. | A neutral record of how the file was built. Useful if you've been flagged by an AI detector and need to show your work. |
+| 🕓 **Writing process** *(local server)* | Reads the editing history Microsoft Word stores inside a .docx: editing sessions, how much text each one added, and editing time. | A neutral record of how the file was built. Useful if you've been flagged by an AI detector and need to show your work. |
 
 It is built for students, researchers, journalists, lawyers and anyone who cites sources. There is no setup, no API key and no account.
 
@@ -30,9 +30,19 @@ It is built for students, researchers, journalists, lawyers and anyone who cites
 
    To run one part only, add `--only sources`, `claims`, `consistency`, `grammar`, `ai` or `history`.
 
-SourceCheck reads `.docx`, `.pdf` (including two-column papers), `.md`, `.txt` and `.bib` files, and pasted text.
+SourceCheck reads `.pdf`, `.md`, `.txt` and `.bib` files, and pasted text. For Word files, paste the text or save as PDF, or add the local server below, which reads `.docx` directly.
 
-Requirements: Claude Code with Node.js 22.12 or newer. On first use, `npx` downloads the SourceCheck lookup server (`sourcecheck-mcp`, pinned to an exact version) from npm.
+Nothing to install: the plugin connects to the hosted SourceCheck lookup server at `https://sourcecheck-ten.vercel.app/mcp`.
+
+### Optional: the local server
+
+The same lookup server also runs on your own computer (Node.js 22.12 or newer). It adds two things the hosted one can't do, because they need your file: reading `.docx` and two-column PDFs directly (`extract_document`), and **writing-process evidence** from Word's editing history (`writing_history`). Lookups then go straight from your computer to the databases, with a local cache. Add it once:
+
+```
+claude mcp add sourcecheck-local -- npx -y sourcecheck-mcp@1.0.0
+```
+
+SourceCheck uses its file tools automatically when they are available.
 
 ## What it checks
 
@@ -151,33 +161,38 @@ This is the unedited output for [`examples/sample.docx`](https://github.com/sury
 
 ## Privacy
 
-SourceCheck is **read-only** and sends **nothing beyond the lookups it needs**.
+SourceCheck is **read-only**, stores nothing and has no telemetry.
 
-- **Your document never leaves your computer through SourceCheck.** The lookup server reads only the file you name. It sends individual references (title, authors, year, DOI) to the databases below, and fetches the links and quote sources you ask it to check. Claim checks send only the DOI or URL of the cited source; your sentence is matched against the source on your computer. Grammar, AI-writing patterns and writing history run entirely locally. Claude itself processes your document as it does any other file you share with it.
-- **What is sent where:**
+- **What reaches the SourceCheck server.** The plugin connects to a lookup server hosted on Vercel. To check your document, Claude sends it:
+  - individual references (title, authors, year, DOI), links and quotes to check;
+  - for claim checks, the sentence that cites a source, plus that source's DOI or URL;
+  - for AI-writing patterns, the document's body text.
+- **What the server does with it.** It looks the items up in the public databases below and returns the results. It writes no logs of request contents, stores nothing and keeps no accounts. Responses from the public databases (never your text) are kept in memory for a few minutes to avoid repeat lookups. The hosting provider records standard request metadata (time, path, IP address) as any web host does; SourceCheck itself does not.
+- **What is sent onward:**
   - Reference details go to `api.crossref.org`, `api.openalex.org` and `eutils.ncbi.nlm.nih.gov`.
   - DOIs go to `www.ebi.ac.uk` (Europe PMC, abstracts and open-access full text), `api.openalex.org` (abstracts) and `api.unpaywall.org`.
   - URLs from your document are requested directly from their own websites, along with those sites' `robots.txt` files.
-  - Each request carries a User-Agent of the form `SourceCheck/1.0 (+https://github.com/suryanshuverma0/sourcecheck; mailto:<contact email>)`, as Crossref's and NCBI's usage policies ask. The contact email is the maintainer's address unless you set your own in the plugin settings. Unpaywall also receives that email as a parameter.
-  - Nothing is sent anywhere else. The fixed hosts are listed under `network.hosts` in `plugin.json`; links from your document can point to any public site, so those can't be listed in advance.
-- **No telemetry, no accounts, no API keys.** SourceCheck has no analytics and phones home to no server of its own.
-- **Local cache:** public database responses are cached on your computer for up to 7 days (link checks for 1 hour) in Claude Code's plugin data folder. The cache is capped at 50 MB, holds public metadata only and never your document, and is deleted when you uninstall the plugin. Turn it off with the **Cache lookups** setting.
+  - Each request carries a User-Agent of the form `SourceCheck/1.0 (+https://github.com/suryanshuverma0/sourcecheck; mailto:<maintainer email>)`, as Crossref's and NCBI's usage policies ask. Unpaywall also receives that email as a parameter.
+  - Your claim sentences and body text are never sent to the databases; they are matched and measured on the SourceCheck server.
+- **Want nothing to leave your computer except the lookups?** Use the [local server](#optional-the-local-server). Then the steps above run on your computer, and only reference details, DOIs and links go to the databases.
+- **Claude** processes your document as it does any other file you share with it.
 - **No file changes:** SourceCheck never modifies your files. It writes a corrected copy or an export only when you ask, and always as a new file.
 - **Safe fetching:**
   - Links are fetched only over http(s), on standard ports.
   - Addresses on private or local networks are refused, including after redirects.
   - `robots.txt` is honoured when fetching quote sources.
   - Fetched text is cleaned of instruction-like content and clearly labelled as untrusted data before Claude sees it.
+- **Abuse limits:** each client can make up to 60 requests a minute, and requests are capped at 2 MB.
 
-## Settings (optional)
+## Local server settings
 
-Open them with `/plugin` → SourceCheck → Configure.
+When you run the local server, these environment variables are available (add them with `-e NAME=value` to `claude mcp add`):
 
-| Setting | What it does |
+| Variable | What it does |
 |---|---|
-| Contact email | Sent to Crossref, NCBI and Unpaywall instead of the maintainer's address. |
-| OpenAlex API key | A free key from [openalex.org](https://openalex.org/settings/api) raises OpenAlex's daily budget tenfold. Without a key, OpenAlex fallback searches are limited to about 100 a day per network. Crossref and PubMed are unaffected. The key is stored in Claude Code's secure credential store. |
-| Cache lookups | On by default. Turn it off to keep nothing on disk. |
+| `SOURCECHECK_CONTACT_EMAIL` | Sent to Crossref, NCBI and Unpaywall instead of the maintainer's address. |
+| `SOURCECHECK_OPENALEX_API_KEY` | A free key from [openalex.org](https://openalex.org/settings/api) raises OpenAlex's daily budget tenfold. |
+| `SOURCECHECK_CACHE=false` | Keep nothing on disk. By default, public database responses are cached for up to 7 days (50 MB cap). |
 
 ## Sources and attribution
 
@@ -199,7 +214,7 @@ SourceCheck is not affiliated with, or endorsed by, any of these organisations.
 - **Bot protection:** some websites block automated requests. Those links come back `UNCHECKABLE`, not `DEAD_LINK`; open them in a browser.
 - **Claim support is a judgment.** SourceCheck retrieves the source's own words and checks numbers deterministically, but deciding whether a passage supports a sentence is Claude's reading. The report labels it that way and quotes the passage, so you can check it. Paywalled papers can often be checked only against their abstract, and up to 15 claims are checked per run.
 - **AI-writing patterns are not detection.** See above: they miss most polished AI text, and formal, technical or non-native writing can show some of them.
-- **Writing history needs a file saved by Word.** It can be erased by "Save As", by copying into a new file or by converting the file. File metadata can also be edited.
+- **Writing history needs the local server and a file saved by Word.** It can be erased by "Save As", by copying into a new file or by converting the file. File metadata can also be edited.
 - **Scanned PDFs** have no text layer. SourceCheck warns you, and Claude can read the pages as images instead.
 - **Rate limits:** a long reference list (hundreds of items) takes a few minutes. OpenAlex's keyless daily budget can run out on very heavy use; affected items are reported as `UNCHECKABLE` with the reason.
 - **Matching is heuristic.** It was tuned on a 50-reference evaluation set: real papers, real papers with wrong details, retracted papers and fabricated references. On that set it scored 50/50, with no real paper marked "not found". That is a small set, so treat the verdicts as strong evidence, not a guarantee, and check anything that matters.

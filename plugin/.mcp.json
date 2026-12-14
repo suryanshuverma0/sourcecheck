@@ -1,13 +1,8 @@
 {
   "mcpServers": {
     "sourcecheck": {
-      "command": "npx",
-      "args": ["-y", "sourcecheck-mcp@1.0.0"],
-      "env": {
-        "SOURCECHECK_CONTACT_EMAIL": "${user_config.contact_email}",
-        "SOURCECHECK_OPENALEX_API_KEY": "${user_config.openalex_api_key}",
-        "SOURCECHECK_CACHE": "${user_config.cache}"
-      }
+      "type": "http",
+      "url": "https://sourcecheck-ten.vercel.app/mcp"
     }
   }
 }

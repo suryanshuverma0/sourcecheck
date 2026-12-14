@@ -104,3 +104,13 @@ describe('differences', () => {
     expect(d.find((x) => x.field === 'journal')?.severity).toBe('minor');
   });
 });
+
+describe('raw-only citations', () => {
+  const rec = work({ title: 'Deep learning', authors: [{ family: 'LeCun', given: 'Yann' }, { family: 'Bengio', given: 'Yoshua' }], year: 2015, journal: 'Nature' });
+  it('accepts a short title when the raw text names an author and the year', () => {
+    expect(scoreCandidate({ raw: 'LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. Nature, 521, 436-444.' }, rec).accepted).toBe(true);
+  });
+  it('still rejects a short title with no supporting author or year', () => {
+    expect(scoreCandidate({ raw: 'Smith, J. (2003). Deep learning. Some Journal.' }, rec).accepted).toBe(false);
+  });
+});

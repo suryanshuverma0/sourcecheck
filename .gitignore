@@ -7,3 +7,4 @@ dist/
 .env.*
 examples/reports/*.jsonl
 examples/reports/*.err
+.vercel

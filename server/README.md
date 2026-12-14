@@ -36,6 +36,10 @@ npx -y sourcecheck-mcp@1.0.0 --transport http      # http://127.0.0.1:3333/mcp
 | `SOURCECHECK_CACHE` | `true` | On-disk cache of public API responses (memory only in HTTP mode) |
 | `SOURCECHECK_CACHE_DIR` | `$CLAUDE_PLUGIN_DATA/cache` or `~/.cache/sourcecheck` | Cache location |
 
+## Hosted deployment
+
+The public endpoint `https://sourcecheck-ten.vercel.app/mcp` runs this code on Vercel: `api/mcp.js` wraps `src/httpApp.ts`, and `vercel.json` routes `/`, `/health` and `/mcp` to it. Each request gets a fresh, stateless MCP server. The file tools (`extract_document`, `writing_history`) are not offered over HTTP. The endpoint checks Host and Origin headers, limits each client to 60 requests a minute and caps requests at 2 MB, and it logs nothing about request contents. To deploy your own copy, run `vercel deploy --prod` from `server/`; set `SOURCECHECK_ALLOWED_HOSTS` if you add a custom domain.
+
 ## Development
 
 ```bash

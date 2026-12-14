@@ -1,5 +1,5 @@
 import type { WorkRecord } from '../sources/types.js';
-import { contentTokens, normalizeDoi } from './normalize.js';
+import { contentTokens, foldDiacritics, normalizeDoi, surnameKeys } from './normalize.js';
 import {
   compareAuthors,
   journalSimilarity,
@@ -85,7 +85,9 @@ export function scoreCandidate(ref: CitedReference, rec: WorkRecord, viaDoi = fa
 
   const yearOK = yd !== null && yd <= 1;
   const authorSupport = authors.overlap !== null && authors.overlap >= T.authorSupport;
-  const support = authorSupport || yearOK;
+  // When only the raw citation was given, look for the record's surnames and year in it.
+  const rawSupport = !ref.authors?.length && ref.year === undefined && rawSupports(ref.raw, rec);
+  const support = authorSupport || yearOK || rawSupport;
   const authorsContradict = authors.overlap === 0;
   const yearContradicts = yd !== null && yd > 1;
   const shortTitle = contentTokens(citedTitle ?? rec.title).length <= 3;
@@ -112,6 +114,15 @@ export function scoreCandidate(ref: CitedReference, rec: WorkRecord, viaDoi = fa
   let score = 0.5 * titleSim + 0.2 * authorScore + 0.15 * yearScore + 0.15 * journalScore;
   if (doiMatch && titleSim >= T.titleStrong) score = Math.max(score, 0.99);
   return { record: rec, titleSim, authors, yearDelta: yd, journalSim, doiMatch, accepted, score: round(score) };
+}
+
+/** True when the raw citation text names one of the record's first three authors and a year within one of it. */
+export function rawSupports(raw: string, rec: WorkRecord): boolean {
+  const words = new Set(foldDiacritics(raw.toLowerCase()).match(/[a-z]+/g) ?? []);
+  const surname = rec.authors.slice(0, 3).some((p) => surnameKeys(`${p.family},`).some((k) => k.length > 1 && words.has(k)));
+  const years = (raw.match(/\b(1[5-9]\d\d|20\d\d)\b/g) ?? []).map(Number);
+  const year = years.some((y) => rec.years.some((ry) => Math.abs(ry - y) <= 1));
+  return surname && year;
 }
 
 export function round(n: number): number {
