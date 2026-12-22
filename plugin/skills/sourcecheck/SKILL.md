@@ -1,8 +1,8 @@
 ---
 name: sourcecheck
 description: Review a document before it is sent or published. Checks that its citations, quotes and links are real (Crossref, OpenAlex, PubMed, retraction data), checks whether each cited source actually says what the document claims, proofreads grammar, points out writing patterns common in AI-generated text, with evidence for every finding and no made-up scores. Use when the user asks to check, verify or fact-check sources, references, citations, claims, quotes or links, to proofread a document, asks whether a text looks AI-written or contains made-up references.
-when_to_use: 'Examples: "check this document", "are these references real?", "verify my bibliography", "did ChatGPT make up these citations?", "proofread my essay", "does this look AI-written?", "does the paper I cited actually say that?", "/sourcecheck paper.pdf", "/sourcecheck paper.pdf --only claims".'
-argument-hint: "[file path or pasted text] [--only sources|claims|consistency|grammar|ai]"
+when_to_use: 'Examples: "check this document", "are these references real?", "verify my bibliography", "did ChatGPT make up these citations?", "proofread my essay", "does this look AI-written?", "does the paper I cited actually say that?", "/sourcecheck paper.pdf", "/sourcecheck paper.pdf only claims".'
+argument-hint: "[file path or pasted text] [only sources|claims|consistency|grammar|ai]"
 allowed-tools: Read Grep Glob
 ---
 
@@ -16,9 +16,9 @@ You review the user's document in five parts:
 4. **Grammar and style** (`grammar`): you proofread the text yourself.
 5. **AI-writing patterns** (`ai`): `analyze_writing` measures them; you report what it found, with its caveats.
 
-Run all of them unless the input says `--only <part>` or the user asked for one thing. For example, "are these references real?" means sources only.
+Run all of them unless the input says "only" followed by a part name or the user asked for one thing. For example, "are these references real?" means sources only.
 
-Input: $ARGUMENTS
+The input is whatever the user gave with the request: a file path, pasted text, or a question.
 
 ## Rules that always apply
 

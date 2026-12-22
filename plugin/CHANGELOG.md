@@ -5,7 +5,7 @@ All notable changes to SourceCheck are documented here. The format follows [Keep
 ## [1.0.0] - 2026-12-15
 
 ### Added
-- Hosted lookup server at `https://sourcecheck-ten.vercel.app/mcp`: the plugin connects to it, so there is nothing to install. It is stateless, keeps no logs of request contents, and rate-limits each client.
+- Hosted lookup server at `https://sourcecheck-ten.vercel.app/mcp`: the plugin connects to it, so there is no setup. It is stateless, keeps no logs of request contents, and rate-limits each client.
 - `/sourcecheck:sourcecheck` skill: extracts references, quotes and links from pasted text and `.pdf`, `.md`, `.txt` and `.bib` files, checks each one, and writes a report with problems listed first and suggested fixes.
 - Lookup server with seven read-only tools:
   - `verify_reference` and `verify_reference_list`: Crossref, then OpenAlex, then PubMed. Fuzzy title, author, year and DOI matching, field-level differences and corrected citations (APA, MLA, BibTeX).

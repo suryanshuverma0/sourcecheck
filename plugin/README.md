@@ -14,24 +14,16 @@ AI writing tools invent sources. They also do something subtler: they cite *real
 
 It is built for students, researchers, journalists, lawyers and anyone who cites sources. There is no setup, no API key and no account.
 
-## Quick start (30 seconds)
+## Quick start
 
-1. Install SourceCheck from the Claude plugin directory. To install from GitHub instead, run:
-   ```
-   /plugin marketplace add suryanshuverma0/sourcecheck
-   /plugin install sourcecheck@sourcecheck
-   ```
-2. Check a file:
-   ```
-   /sourcecheck:sourcecheck ~/Documents/essay.pdf
-   ```
-   You can also just ask: *"Check the sources in essay.pdf"*, *"Does the paper I cited actually say that?"*, or paste text and say *"Are these references real?"*
+1. Add SourceCheck from the Claude plugin directory.
+2. Ask Claude to check a document, for example *"Check the sources in essay.pdf"*, *"Does the paper I cited actually say that?"*, or paste text and say *"Are these references real?"* You can also type `/sourcecheck:sourcecheck essay.pdf`.
 
-   To run one part only, add `--only sources`, `claims`, `consistency`, `grammar` or `ai`.
+   To run one part only, say so, for example *"only check the claims"*. The parts are sources, claims, consistency, grammar and ai.
 
-SourceCheck reads `.pdf`, `.md`, `.txt` and `.bib` files, and pasted text. For Word files, paste the text or save as PDF.
+SourceCheck reads PDF, Markdown, plain-text and BibTeX files, and pasted text. For Word files, paste the text or save as PDF.
 
-Nothing to install: the plugin connects to the hosted SourceCheck lookup server at `https://sourcecheck-ten.vercel.app/mcp`.
+There is no setup: the plugin connects to the hosted SourceCheck lookup server at https://sourcecheck-ten.vercel.app/mcp.
 
 ## What it checks
 
@@ -179,7 +171,6 @@ SourceCheck is not affiliated with, or endorsed by, any of these organisations.
 
 - **v1.1:** court cases, via CourtListener's citation lookup API.
 - **v1.2:** follow a statistic through chains of citations back to its original source.
-- **v1.3:** a hosted remote connector, so SourceCheck works in the Claude web and desktop apps without a local install. The server already supports Streamable HTTP.
 
 ## Support
 
