@@ -24,9 +24,12 @@ Verdicts: `VERIFIED`, `MISMATCH`, `NOT_FOUND`, `RETRACTED`, `DEAD_LINK`, `UNCHEC
 
 ## Run
 
+Build it once (Node.js 22.12 or newer), then start it over stdio or HTTP:
+
 ```bash
-npx -y sourcecheck-mcp@1.0.0                      # stdio
-npx -y sourcecheck-mcp@1.0.0 --transport http      # http://127.0.0.1:3333/mcp
+npm install && npm run build
+node dist/index.js                       # stdio
+node dist/index.js --transport http      # http://127.0.0.1:3333/mcp
 ```
 
 | Environment variable | Default | Purpose |
@@ -41,7 +44,7 @@ npx -y sourcecheck-mcp@1.0.0 --transport http      # http://127.0.0.1:3333/mcp
 The same server runs locally over stdio (Node.js 22.12 or newer). Locally it also offers two file tools the hosted endpoint doesn't: `extract_document` (reads `.docx`, two-column PDFs and other files directly) and `writing_history` (writing-process evidence from Word's editing history). Lookups then go straight from your computer to the databases, with an on-disk cache.
 
 ```bash
-claude mcp add sourcecheck-local -- npx -y sourcecheck-mcp@1.0.0
+claude mcp add sourcecheck-local -- node "$(pwd)/dist/index.js"   # run from server/ after npm run build
 ```
 
 This is separate from the SourceCheck plugin in the Claude directory, which uses only the hosted endpoint.

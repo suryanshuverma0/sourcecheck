@@ -1,5 +1,7 @@
 # Claude plugin directory submission: SourceCheck
 
+> **Record of the submission.** SourceCheck v1.0.0 was approved and published in the Claude plugin directory in December 2026.
+
 Checked against claude.com/docs/plugins/submit and the pre-submission checklist (read 2026-12-15).
 
 ## Listing

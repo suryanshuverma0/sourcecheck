@@ -1,0 +1,21 @@
+name: Bug report
+description: Something doesn't work (an error, a crash, a broken report)
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you asked, what you expected and what you got. Include any error message.
+    validations:
+      required: true
+  - type: input
+    id: where
+    attributes:
+      label: Where you ran it
+      placeholder: Claude Code, Claude desktop app, claude.ai, Cowork…
+  - type: textarea
+    id: input
+    attributes:
+      label: Input that triggers it
+      description: The smallest example that reproduces the problem. Don't paste private or unpublished text.

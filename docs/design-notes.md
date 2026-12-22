@@ -1,6 +1,6 @@
 # SourceCheck — v1 Plan
 
-Status: **draft for review**. Nothing is built yet.
+> **Historical document.** This is the original design plan, written before SourceCheck was built (December 2026). Some details changed during development: for example, the plugin now uses a hosted lookup server instead of a local npm package. The [main README](../README.md) describes SourceCheck as it is now.
 
 **Decisions (2026-12-15):**
 1. Ship the server as npm package `sourcecheck-mcp`, launched by a pinned `npx`.
