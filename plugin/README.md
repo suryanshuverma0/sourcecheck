@@ -12,18 +12,15 @@ AI writing tools invent sources. They also do something subtler: they cite *real
 | ✍️ **Grammar** | Claude proofreads the text. Deterministic checks catch repeated words, unbalanced brackets and mixed US/UK spelling. | Errors with locations and fixes. Your style is left alone. |
 | 🤖 **AI-writing patterns** | Measures chatbot leftovers, stock AI phrasing, uniform sentences and formulaic transitions. | Patterns with paragraph numbers and examples. **No made-up "% AI" score.** |
 
-It is built for students, researchers, journalists, lawyers and anyone who cites sources. There is no setup, no API key and no account.
+It is built for students, researchers, journalists, lawyers and anyone who cites sources. It needs no account.
 
-## Quick start
+## How to use it
 
-1. Add SourceCheck from the Claude plugin directory.
-2. Ask Claude to check a document, for example *"Check the sources in essay.pdf"*, *"Does the paper I cited actually say that?"*, or paste text and say *"Are these references real?"* You can also type `/sourcecheck:sourcecheck essay.pdf`.
+Ask Claude to check a document, for example *"Check the sources in essay.pdf"*, *"Does the paper I cited actually say that?"*, or paste text and say *"Are these references real?"*
 
-   To run one part only, say so, for example *"only check the claims"*. The parts are sources, claims, consistency, grammar and ai.
+To run one part only, say so, for example *"only check the claims"*. The parts are sources, claims, consistency, grammar and ai.
 
 SourceCheck reads PDF, Markdown, plain-text and BibTeX files, and pasted text. For Word files, paste the text or save as PDF.
-
-There is no setup: the plugin connects to the hosted SourceCheck lookup server at https://sourcecheck-ten.vercel.app/mcp.
 
 ## What it checks
 
