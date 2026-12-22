@@ -32,7 +32,7 @@
 ## Contents
 
 - [The problem](#-the-problem)
-- [Who it's for](#-whos-it-for)
+- [Who it's for](#-who-its-for)
 - [What it checks](#-what-it-checks)
 - [Get started](#-get-started)
 - [How to use it](#-how-to-use-it)
