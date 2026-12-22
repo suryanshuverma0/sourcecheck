@@ -18,6 +18,10 @@
 </p>
 
 <p align="center">
+  <img src="docs/assets/demo.gif" alt="Demo: SourceCheck verifies one reference, flags an invented one as not found, and shows that a cited trial reported 95%, not the 70% the essay claims." width="800">
+</p>
+
+<p align="center">
   <a href="#-get-started">Get started</a> ·
   <a href="#-what-it-checks">What it checks</a> ·
   <a href="#-how-to-use-it">How to use it</a> ·
