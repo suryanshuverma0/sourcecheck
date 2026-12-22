@@ -52,10 +52,6 @@ Unless the user limited the check to sources, add a heading **Grammar and style*
 
 Unless the user limited the check, add a heading **Writing patterns** as described in [writing.md](writing.md). Keep it short, never give a score, and always include the "patterns, not proof" sentence.
 
-## 4b. Writing process
-
-For `.docx` files, unless the user limited the check, add the section described in [writing.md](writing.md#writing-process-from-writing_history-docx-only).
-
 ## 5. Notes (only if needed)
 
 Short bullets after the table for:

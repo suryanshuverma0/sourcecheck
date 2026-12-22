@@ -36,6 +36,16 @@ npx -y sourcecheck-mcp@1.0.0 --transport http      # http://127.0.0.1:3333/mcp
 | `SOURCECHECK_CACHE` | `true` | On-disk cache of public API responses (memory only in HTTP mode) |
 | `SOURCECHECK_CACHE_DIR` | `$CLAUDE_PLUGIN_DATA/cache` or `~/.cache/sourcecheck` | Cache location |
 
+## Running it on your own computer
+
+The same server runs locally over stdio (Node.js 22.12 or newer). Locally it also offers two file tools the hosted endpoint doesn't: `extract_document` (reads `.docx`, two-column PDFs and other files directly) and `writing_history` (writing-process evidence from Word's editing history). Lookups then go straight from your computer to the databases, with an on-disk cache.
+
+```bash
+claude mcp add sourcecheck-local -- npx -y sourcecheck-mcp@1.0.0
+```
+
+This is separate from the SourceCheck plugin in the Claude directory, which uses only the hosted endpoint.
+
 ## Hosted deployment
 
 The public endpoint `https://sourcecheck-ten.vercel.app/mcp` runs this code on Vercel: `api/mcp.js` wraps `src/httpApp.ts`, and `vercel.json` routes `/`, `/health` and `/mcp` to it. Each request gets a fresh, stateless MCP server. The file tools (`extract_document`, `writing_history`) are not offered over HTTP. The endpoint checks Host and Origin headers, limits each client to 60 requests a minute and caps requests at 2 MB, and it logs nothing about request contents. To deploy your own copy, run `vercel deploy --prod` from `server/`; set `SOURCECHECK_ALLOWED_HOSTS` if you add a custom domain.

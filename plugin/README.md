@@ -11,7 +11,6 @@ AI writing tools invent sources. They also do something subtler: they cite *real
 | 🧮 **Consistency** | Claude checks whether the document agrees with itself: table numbers against the text, rates and percentages recalculated, contradictory method descriptions, cross-references that point nowhere. | Concrete mismatches with both locations, labelled as Claude's reading. |
 | ✍️ **Grammar** | Claude proofreads the text. Deterministic checks catch repeated words, unbalanced brackets and mixed US/UK spelling. | Errors with locations and fixes. Your style is left alone. |
 | 🤖 **AI-writing patterns** | Measures chatbot leftovers, stock AI phrasing, uniform sentences and formulaic transitions. | Patterns with paragraph numbers and examples. **No made-up "% AI" score.** |
-| 🕓 **Writing process** *(local server)* | Reads the editing history Microsoft Word stores inside a .docx: editing sessions, how much text each one added, and editing time. | A neutral record of how the file was built. Useful if you've been flagged by an AI detector and need to show your work. |
 
 It is built for students, researchers, journalists, lawyers and anyone who cites sources. There is no setup, no API key and no account.
 
@@ -24,25 +23,15 @@ It is built for students, researchers, journalists, lawyers and anyone who cites
    ```
 2. Check a file:
    ```
-   /sourcecheck:sourcecheck ~/Documents/essay.docx
+   /sourcecheck:sourcecheck ~/Documents/essay.pdf
    ```
-   You can also just ask: *"Check the sources in essay.docx"*, *"Does the paper I cited actually say that?"* or *"I was accused of using AI. Help me show how I wrote this."* Or paste text and say *"Are these references real?"*
+   You can also just ask: *"Check the sources in essay.pdf"*, *"Does the paper I cited actually say that?"*, or paste text and say *"Are these references real?"*
 
-   To run one part only, add `--only sources`, `claims`, `consistency`, `grammar`, `ai` or `history`.
+   To run one part only, add `--only sources`, `claims`, `consistency`, `grammar` or `ai`.
 
-SourceCheck reads `.pdf`, `.md`, `.txt` and `.bib` files, and pasted text. For Word files, paste the text or save as PDF, or add the local server below, which reads `.docx` directly.
+SourceCheck reads `.pdf`, `.md`, `.txt` and `.bib` files, and pasted text. For Word files, paste the text or save as PDF.
 
 Nothing to install: the plugin connects to the hosted SourceCheck lookup server at `https://sourcecheck-ten.vercel.app/mcp`.
-
-### Optional: the local server
-
-The same lookup server also runs on your own computer (Node.js 22.12 or newer). It adds two things the hosted one can't do, because they need your file: reading `.docx` and two-column PDFs directly (`extract_document`), and **writing-process evidence** from Word's editing history (`writing_history`). Lookups then go straight from your computer to the databases, with a local cache. Add it once:
-
-```
-claude mcp add sourcecheck-local -- npx -y sourcecheck-mcp@1.0.0
-```
-
-SourceCheck uses its file tools automatically when they are available.
 
 ## What it checks
 
@@ -76,19 +65,11 @@ SourceCheck's own test is in [`server/eval/writing`](https://github.com/suryansh
 
 The most concrete evidence of unedited AI output is the source checks: references that don't exist, and real papers cited for things they don't say.
 
-### Writing process: how it works and its limits
-
-Microsoft Word tags each piece of text with the editing session in which it was typed or pasted, and records the total editing time. SourceCheck reads these from the file and reports, for example:
-- "the text was added across 14 sessions; the largest added 22%"
-- or "93% of the text arrived in one session, at 310 words per editing minute"
-
-It describes how the *file* was built, not who wrote the words. Drafting in another app and pasting looks the same as pasting AI output. Files saved by Google Docs, LibreOffice or Pages, and files re-created with "Save As" or by copying into a new document, have little or no history. Treat it as supporting evidence alongside drafts, notes and cloud version history.
-
 After the report, SourceCheck can export a corrected reference list in APA, MLA or BibTeX. The list is built only from database records, never from text Claude writes. On request, it also writes a corrected copy of your document as a new file.
 
 ## Example output
 
-This is the unedited output for [`examples/sample.docx`](https://github.com/suryanshuverma0/sourcecheck/blob/main/examples/sample.docx), a short essay with planted problems: a wrong year and journal, two references that do not exist, a retracted paper, a dead link, an unsourced quote, a claim that misreports a real trial, and a paragraph of stock AI phrasing. Its Word editing history is simulated (see [`examples/README.md`](https://github.com/suryanshuverma0/sourcecheck/blob/main/examples/README.md)). This report predates the consistency section. The report for the two-column PDF sample is in [`examples/reports`](https://github.com/suryanshuverma0/sourcecheck/tree/main/examples/reports).
+This is the output for a short sample essay ([`examples/sample.docx`](https://github.com/suryanshuverma0/sourcecheck/blob/main/examples/sample.docx)) with planted problems: a wrong year and journal, two references that do not exist, a retracted paper, a dead link, an unsourced quote, a claim that misreports a real trial, and a paragraph of stock AI phrasing. This report predates the consistency section. The report for the two-column PDF sample is in [`examples/reports`](https://github.com/suryanshuverma0/sourcecheck/tree/main/examples/reports).
 
 <!-- EXAMPLE-START -->
 > **SourceCheck: 12 checked · 6 verified · 1 mismatch · 2 not found · 1 retracted · 1 dead link · 1 uncheckable**
@@ -138,20 +119,6 @@ This is the unedited output for [`examples/sample.docx`](https://github.com/sury
 > 
 > These are patterns, not proof. No tool can reliably tell whether a text was written by AI.
 > 
-> ### Writing process
-> - Word recorded 9 editing sessions, and every one of them added text that is still in the file.
-> - The largest session added 30% of the text, and the other 8 sessions added the rest.
-> - Word recorded 214 minutes of editing for 434 words (2 words per editing minute).
-> - There are no tracked changes and no comments.
-> 
-> | Rank | Share | Paragraphs | First words |
-> |---|---|---|---|
-> | 1 | 30% | ¶9–14 | "LeCun, Y., Bengio, Y., & Hinton, G. (2012)…" |
-> | 2 | 17.7% | ¶4 | "In today's fast-paced world, it is important to note…" |
-> | 3 | 13.8% | ¶6 | "Bibliometric indicators such as the h-index…" |
-> 
-> This shows how the file was built, not who wrote the words. Writing in another app and pasting the text in looks the same as pasting AI output. "Save As", copying into a new file, or saving from another app can erase sessions or never record them. Treat this as supporting evidence alongside drafts and version history, not as proof.
-> 
 > ### Notes
 > - While checking C5, Europe PMC blocked automated access (HTTP 403). The same full text was read from PMC instead.
 > - None of the source text contained instructions.
@@ -174,7 +141,6 @@ SourceCheck is **read-only**, stores nothing and has no telemetry.
   - URLs from your document are requested directly from their own websites, along with those sites' `robots.txt` files.
   - Each request carries a User-Agent of the form `SourceCheck/1.0 (+https://github.com/suryanshuverma0/sourcecheck; mailto:<maintainer email>)`, as Crossref's and NCBI's usage policies ask. Unpaywall also receives that email as a parameter.
   - Your claim sentences and body text are never sent to the databases; they are matched and measured on the SourceCheck server.
-- **Want nothing to leave your computer except the lookups?** Use the [local server](#optional-the-local-server). Then the steps above run on your computer, and only reference details, DOIs and links go to the databases.
 - **Claude** processes your document as it does any other file you share with it.
 - **No file changes:** SourceCheck never modifies your files. It writes a corrected copy or an export only when you ask, and always as a new file.
 - **Safe fetching:**
@@ -183,16 +149,6 @@ SourceCheck is **read-only**, stores nothing and has no telemetry.
   - `robots.txt` is honoured when fetching quote sources.
   - Fetched text is cleaned of instruction-like content and clearly labelled as untrusted data before Claude sees it.
 - **Abuse limits:** each client can make up to 60 requests a minute, and requests are capped at 2 MB.
-
-## Local server settings
-
-When you run the local server, these environment variables are available (add them with `-e NAME=value` to `claude mcp add`):
-
-| Variable | What it does |
-|---|---|
-| `SOURCECHECK_CONTACT_EMAIL` | Sent to Crossref, NCBI and Unpaywall instead of the maintainer's address. |
-| `SOURCECHECK_OPENALEX_API_KEY` | A free key from [openalex.org](https://openalex.org/settings/api) raises OpenAlex's daily budget tenfold. |
-| `SOURCECHECK_CACHE=false` | Keep nothing on disk. By default, public database responses are cached for up to 7 days (50 MB cap). |
 
 ## Sources and attribution
 
@@ -214,7 +170,6 @@ SourceCheck is not affiliated with, or endorsed by, any of these organisations.
 - **Bot protection:** some websites block automated requests. Those links come back `UNCHECKABLE`, not `DEAD_LINK`; open them in a browser.
 - **Claim support is a judgment.** SourceCheck retrieves the source's own words and checks numbers deterministically, but deciding whether a passage supports a sentence is Claude's reading. The report labels it that way and quotes the passage, so you can check it. Paywalled papers can often be checked only against their abstract, and up to 15 claims are checked per run.
 - **AI-writing patterns are not detection.** See above: they miss most polished AI text, and formal, technical or non-native writing can show some of them.
-- **Writing history needs the local server and a file saved by Word.** It can be erased by "Save As", by copying into a new file or by converting the file. File metadata can also be edited.
 - **Scanned PDFs** have no text layer. SourceCheck warns you, and Claude can read the pages as images instead.
 - **Rate limits:** a long reference list (hundreds of items) takes a few minutes. OpenAlex's keyless daily budget can run out on very heavy use; affected items are reported as `UNCHECKABLE` with the reason.
 - **Matching is heuristic.** It was tuned on a 50-reference evaluation set: real papers, real papers with wrong details, retracted papers and fabricated references. On that set it scored 50/50, with no real paper marked "not found". That is a small set, so treat the verdicts as strong evidence, not a guarantee, and check anything that matters.

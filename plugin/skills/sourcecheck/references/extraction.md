@@ -2,8 +2,8 @@
 
 ## Where to look
 
-- The reference list / bibliography / works cited / sources section (usually at the end; in two-column PDFs it may continue across columns and pages — `extract_document` already orders columns).
-- Footnotes and endnotes (`.docx` footnotes appear at the end of the extracted text).
+- The reference list / bibliography / works cited / sources section (usually at the end; in two-column PDFs it may continue across columns and pages).
+- Footnotes and endnotes.
 - Inline full citations, e.g. "as shown in *Deep learning* (LeCun et al., Nature, 2015)".
 - Short in-text citations such as "(Smith, 2020)" or "[12]" point to reference-list entries; check the entry, not the pointer. If an in-text citation has no matching entry, list it as `UNCHECKABLE` with the reason "cited in text but missing from the reference list".
 
