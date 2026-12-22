@@ -19,7 +19,7 @@ Add a heading **Does the source say that?** with a line such as "12 claims check
 
 | # | Claim (¶) | Source | Assessment | What the source says |
 |---|---|---|---|---|
-| C2 | "Vaccinating nurses cut flu by 80%" (¶4) | Ref 7 | ❌ Not supported | The source reports a reduction "by 42 percent" (abstract, linked). 80% does not appear. |
+| C2 | "Vaccinating nurses cut flu by 80%" (¶4) | Ref 7 | ❌ Not supported | The source reports a reduction "by 42 percent" ([abstract](https://europepmc.org/article/MED/123)). 80% does not appear. |
 
 - **What the source says** is a short direct quote (under 40 words) from a returned passage, in quotation marks, with a link to `retrieved_from`. Never quote anything the tool did not return.
 - Add one line under the table: "Assessments are Claude's reading of the quoted passages; check the source before relying on them."

@@ -30,13 +30,9 @@ The input is whatever the user gave with the request: a file path, pasted text, 
 
 ## Step 1 — Get the text
 
-- **An attached file** (PDF, Word, Markdown, plain text): the app has usually already put its text in the conversation. Use that text directly.
+- **An attached file** (PDF, Word, Markdown, plain text): the app has usually already given you its text. Use that text directly.
 - **A file path** (`.pdf`, `.md`, `.txt`, `.bib`): read the file with the Read tool. Read long PDFs in page ranges until you have all of it. If a PDF has no text layer, tell the user and read the pages visually instead.
-- **A Word file path** (`.docx`): the Read tool cannot open Word files, so get the text another way, in this order:
-  1. If you have a tool or skill that reads Word documents, use it.
-  2. Otherwise, if you can run code, extract the text yourself: a `.docx` file is a zip archive, and the body text is in `word/document.xml` (paragraphs are `w:p` elements, text runs are `w:t`). Footnotes and endnotes are in `word/footnotes.xml` and `word/endnotes.xml`; include them, because references often live there. Keep paragraph breaks so paragraph numbers in the report stay right. Tell the user which file you read.
-  3. If neither works, ask the user to paste the text or save the file as PDF. Never guess at the content.
-  An older `.doc` file (not `.docx`) cannot be read this way: ask for a `.docx`, a PDF or pasted text.
+- **A Word document** (`.docx`): the Read tool cannot open Word documents. If you have a tool or skill that reads Word documents, use it. Otherwise, if your tools let you, extract the text yourself from the document's own XML, including footnotes and endnotes (references often live there), and keep paragraph breaks so paragraph numbers in the report stay right. If neither works, ask the user to paste the text or save the document as PDF. Never guess at the content. An older `.doc` document cannot be read this way: ask for a `.docx`, a PDF or pasted text.
 - **Pasted text** or text earlier in the conversation: use it directly.
 - **Nothing given**: ask the user to paste the text or give a file path. Stop.
 
@@ -50,7 +46,7 @@ Read the whole document and list:
 2. **Quotes** — passages in quotation marks that are attributed to a specific source. Note which reference or URL they are attributed to. Paraphrases are not quotes.
 3. **Links** — every `http(s)` URL in the text. Skip `doi.org` links of references you are already checking.
 
-Read `references/extraction.md` for citation styles (APA, MLA, Chicago, Vancouver, IEEE, Harvard, legal and web citations) and edge cases.
+Read [references/extraction.md](references/extraction.md) for citation styles (APA, MLA, Chicago, Vancouver, IEEE, Harvard, legal and web citations) and edge cases.
 
 Tell the user in one line what you found, e.g. "Found 24 references, 3 quotes and 6 links. Checking them now."
 
@@ -65,7 +61,7 @@ If a tool returns an error or `UNCHECKABLE` because a database is down or rate-l
 
 ## Step 3a — Claim support
 
-For the references that came back `VERIFIED`, `MISMATCH` or `RETRACTED` with a `matched.doi`, find the sentences in the body that cite them, and call `check_claim` with the sentence (`claim`) and the DOI (`source`). For cited web pages, pass the URL instead. Check at most 15 claims per run. Take claims with numbers, strong wording ("proves", "most", "always", "causes") and the main argument first, and tell the user if you checked only some. Then follow `references/claims.md` to judge each one.
+For the references that came back `VERIFIED`, `MISMATCH` or `RETRACTED` with a `matched.doi`, find the sentences in the body that cite them, and call `check_claim` with the sentence (`claim`) and the DOI (`source`). For cited web pages, pass the URL instead. Check at most 15 claims per run. Take claims with numbers, strong wording ("proves", "most", "always", "causes") and the main argument first, and tell the user if you checked only some. Then follow [references/claims.md](references/claims.md) to judge each one.
 
 ## Step 3a2 — Consistency (you do this yourself)
 
@@ -79,15 +75,15 @@ Label the whole section as your reading. Don't report style, and don't speculate
 
 ## Step 3b — Grammar and style (you do this yourself)
 
-Proofread the body text (not the reference list). Follow `references/writing.md`: report real errors (spelling, grammar, punctuation, wrong word, agreement, tense), each with its location, the original text and the fix. Do not rewrite the author's voice or report style preferences as errors. Merge in the `mechanical_issues` from `analyze_writing`.
+Proofread the body text (not the reference list). Follow [references/writing.md](references/writing.md): report real errors (spelling, grammar, punctuation, wrong word, agreement, tense), each with its location, the original text and the fix. Do not rewrite the author's voice or report style preferences as errors. Merge in the `mechanical_issues` from `analyze_writing`.
 
 ## Step 3c — AI-writing patterns
 
-Call `analyze_writing` with the document's body `text`. Report only what it returns, following `references/writing.md`. **Never give a percentage, probability or verdict on whether a person or an AI wrote the text**, even if asked. Say that no tool can determine this reliably, and point to the concrete evidence instead: chatbot leftovers, and references or quotes that could not be verified.
+Call `analyze_writing` with the document's body `text`. Report only what it returns, following [references/writing.md](references/writing.md). **Never give a percentage, probability or verdict on whether a person or an AI wrote the text**, even if asked. Say that no tool can determine this reliably, and point to the concrete evidence instead: chatbot leftovers, and references or quotes that could not be verified.
 
 ## Step 4 — Write the report
 
-Follow `references/report.md` exactly: a summary line, the sources table with problems first, then the claim-support, consistency, grammar and writing-pattern sections, then notes. Use the verdict meanings in `references/verdicts.md`.
+Follow [references/report.md](references/report.md) exactly: a summary line, the sources table with problems first, then the claim-support, consistency, grammar and writing-pattern sections, then notes. Use the verdict meanings in [references/verdicts.md](references/verdicts.md).
 
 ## Step 5 — Offer fixes
 

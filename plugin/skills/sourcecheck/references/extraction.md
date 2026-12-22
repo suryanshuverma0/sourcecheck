@@ -11,7 +11,7 @@
 
 | Style | Example | Fields |
 |---|---|---|
-| APA | Smith, J., & Lee, K. (2020). Title of paper. *Journal*, 12(3), 45–67. (DOI link) | authors, year, title, journal, volume, issue, pages, doi |
+| APA | Smith, J., & Lee, K. (2020). Title of paper. *Journal*, 12(3), 45–67. https://doi.org/… | authors, year, title, journal, volume, issue, pages, doi |
 | MLA | Smith, John, and Kim Lee. "Title of Paper." *Journal*, vol. 12, no. 3, 2020, pp. 45–67. | same |
 | Chicago (author-date) | Smith, John, and Kim Lee. 2020. "Title of Paper." *Journal* 12 (3): 45–67. | same |
 | Vancouver / AMA | Smith J, Lee K. Title of paper. J Abbrev. 2020;12(3):45-67. doi:… | authors as `Smith J`; journal may be abbreviated (keep it as written) |
