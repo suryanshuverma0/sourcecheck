@@ -2,6 +2,11 @@
 
 All notable changes to SourceCheck are documented here. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow [Semantic Versioning](https://semver.org/).
 
+## [1.1.0] - 2026-12-23
+
+### Added
+- Word (`.docx`) documents. In the Claude apps, an attached Word file is used directly. In Claude Code, SourceCheck extracts the text from the file, including footnotes and endnotes, so references kept there are checked too.
+
 ## [1.0.0] - 2026-12-15
 
 ### Added

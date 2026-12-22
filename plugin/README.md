@@ -16,11 +16,11 @@ It is built for students, researchers, journalists, lawyers and anyone who cites
 
 ## How to use it
 
-Ask Claude to check a document, for example *"Check the sources in essay.pdf"*, *"Does the paper I cited actually say that?"*, or paste text and say *"Are these references real?"*
+Ask Claude to check a document, for example *"Check the sources in essay.docx"*, *"Does the paper I cited actually say that?"*, or paste text and say *"Are these references real?"*
 
 To run one part only, say so, for example *"only check the claims"*. The parts are sources, claims, consistency, grammar and ai.
 
-SourceCheck reads PDF, Markdown, plain-text and BibTeX files, and pasted text. For Word files, paste the text or save as PDF.
+SourceCheck reads Word (`.docx`), PDF, Markdown, plain-text and BibTeX files, and pasted text. In the Claude apps, attach the file; in Claude Code, give its path. Older `.doc` files need saving as `.docx` or PDF first.
 
 ## What it checks
 

@@ -1,7 +1,7 @@
 ---
 name: sourcecheck
 description: Review a document before it is sent or published. Checks that its citations, quotes and links are real (Crossref, OpenAlex, PubMed, retraction data), checks whether each cited source actually says what the document claims, proofreads grammar, points out writing patterns common in AI-generated text, with evidence for every finding and no made-up scores. Use when the user asks to check, verify or fact-check sources, references, citations, claims, quotes or links, to proofread a document, asks whether a text looks AI-written or contains made-up references.
-when_to_use: 'Examples: "check this document", "are these references real?", "verify my bibliography", "did ChatGPT make up these citations?", "proofread my essay", "does this look AI-written?", "does the paper I cited actually say that?", "/sourcecheck paper.pdf", "/sourcecheck paper.pdf only claims".'
+when_to_use: 'Examples: "check this document", "are these references real?", "verify my bibliography", "did ChatGPT make up these citations?", "proofread my essay", "does this look AI-written?", "does the paper I cited actually say that?", "/sourcecheck paper.pdf", "/sourcecheck paper.pdf only claims", "/sourcecheck thesis.docx".'
 argument-hint: "[file path or pasted text] [only sources|claims|consistency|grammar|ai]"
 allowed-tools: Read Grep Glob
 ---
@@ -30,7 +30,13 @@ The input is whatever the user gave with the request: a file path, pasted text, 
 
 ## Step 1 — Get the text
 
-- **A file path** (`.pdf`, `.md`, `.txt`, `.bib`): read the file with the Read tool. Read long PDFs in page ranges until you have all of it. A `.docx` file cannot be read this way: ask the user to paste the text or save it as PDF. If a PDF has no text layer, tell the user and read the pages visually instead.
+- **An attached file** (PDF, Word, Markdown, plain text): the app has usually already put its text in the conversation. Use that text directly.
+- **A file path** (`.pdf`, `.md`, `.txt`, `.bib`): read the file with the Read tool. Read long PDFs in page ranges until you have all of it. If a PDF has no text layer, tell the user and read the pages visually instead.
+- **A Word file path** (`.docx`): the Read tool cannot open Word files, so get the text another way, in this order:
+  1. If you have a tool or skill that reads Word documents, use it.
+  2. Otherwise, if you can run code, extract the text yourself: a `.docx` file is a zip archive, and the body text is in `word/document.xml` (paragraphs are `w:p` elements, text runs are `w:t`). Footnotes and endnotes are in `word/footnotes.xml` and `word/endnotes.xml`; include them, because references often live there. Keep paragraph breaks so paragraph numbers in the report stay right. Tell the user which file you read.
+  3. If neither works, ask the user to paste the text or save the file as PDF. Never guess at the content.
+  An older `.doc` file (not `.docx`) cannot be read this way: ask for a `.docx`, a PDF or pasted text.
 - **Pasted text** or text earlier in the conversation: use it directly.
 - **Nothing given**: ask the user to paste the text or give a file path. Stop.
 

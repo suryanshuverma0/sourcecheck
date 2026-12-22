@@ -1,7 +1,7 @@
 {
   "name": "sourcecheck",
   "displayName": "SourceCheck",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Check a document before you send or publish it: are its references real, do the cited sources actually say what you claim, are quotes and links right? Also proofreads and flags AI-writing patterns with evidence (never a made-up score). Read-only; no API keys.",
   "author": {
     "name": "suryanshuverma",

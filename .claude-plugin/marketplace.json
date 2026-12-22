@@ -7,7 +7,7 @@
       "name": "sourcecheck",
       "source": "./plugin",
       "description": "Check that the citations, quotes and links in a document are real before you send or publish it.",
-      "version": "1.0.0"
+      "version": "1.1.0"
     }
   ]
 }

@@ -152,7 +152,7 @@ Just ask Claude in plain language. SourceCheck starts when you ask about sources
 
 ### Check a whole document
 
-> Check the sources in thesis.pdf
+> Check the sources in thesis.docx
 
 > Run SourceCheck on my essay. *(then attach or paste it)*
 
@@ -182,7 +182,8 @@ In Claude Code, add `only` and a part name to the command: `/sourcecheck:sourcec
 | Markdown and plain text | ✅ |
 | BibTeX (`.bib`) | ✅ |
 | Pasted text, a single reference, or a whole bibliography | ✅ |
-| Word (`.docx`) | Paste the text or save it as PDF |
+| Word (`.docx`) | ✅ Attach it in the Claude apps, or give the path in Claude Code |
+| Older Word (`.doc`) | Save it as `.docx` or PDF first |
 | Scanned PDFs (images only) | SourceCheck warns you; Claude can read the pages as images instead |
 
 Reference styles it understands: APA, MLA, Chicago, Harvard, IEEE, Vancouver and numbered lists, as well as DOIs and plain URLs.
@@ -475,7 +476,6 @@ The hosted endpoint runs on Vercel from [`server/`](server/). Deploy your own wi
 
 - **Court cases:** legal citations via CourtListener's citation lookup.
 - **Citation chains:** follow a statistic through chains of citations back to its original source.
-- **Word files in the Claude apps:** read `.docx` directly, without saving as PDF first.
 
 Have an idea? [Open an issue](https://github.com/suryanshuverma0/sourcecheck/issues/new/choose).
 
