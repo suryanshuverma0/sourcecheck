@@ -20,25 +20,25 @@ One row per item. **Problems first**, in this order: `RETRACTED`, `NOT_FOUND`, `
 
 | # | Item | Verdict | Evidence | Suggested fix |
 |---|------|---------|----------|---------------|
-| 7 | Wakefield et al. (1998), *Lancet* | ⛔ RETRACTED | [Crossref record](https://doi.org/10.1016/s0140-6736(97)11096-0) · retraction notice [10.1016/s0140-6736(10)60175-4](https://doi.org/10.1016/s0140-6736(10)60175-4) (Retraction Watch) | Remove, or cite it only as a retracted paper. |
+| 7 | Wakefield et al. (1998), *Lancet* | ⛔ RETRACTED | Crossref record (linked) · retraction notice (linked, Retraction Watch) | Remove, or cite it only as a retracted paper. |
 | 3 | Thornton & Feldstein (2021), "Neural correlates of moral fatigue…" | ❓ NOT FOUND | No match in Crossref, OpenAlex or PubMed. Closest record: "The neural correlates of maternal sensitivity…" (not a match) | Could not verify. Ask the author for a DOI or link; if none exists, remove it. |
-| 1 | LeCun et al. (2012), *Science* | ⚠️ MISMATCH | [Crossref record](https://doi.org/10.1038/nature14539) | Year 2012 → **2015**; journal *Science* → ***Nature***. Corrected: LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436–444. https://doi.org/10.1038/nature14539 |
-| L2 | https://example.org/old-report | 🔗 DEAD LINK | HTTP 404 | Find the page's new address, or cite an archived copy (web.archive.org). |
-| Q1 | "most claimed research findings are false" | ✅ VERIFIED | Found word for word in the [open-access full text](https://europepmc.org/article/PMC/PMC1182327) | — |
+| 1 | LeCun et al. (2012), *Science* | ⚠️ MISMATCH | Crossref record (linked) | Year 2012 → **2015**; journal *Science* → ***Nature***. Corrected: LeCun, Y., Bengio, Y., & Hinton, G. (2015). Deep learning. *Nature*, 521(7553), 436–444. (DOI link from the record) |
+| L2 | (the cited page address) | 🔗 DEAD LINK | HTTP 404 | Find the page's new address, or cite an archived copy from the Internet Archive. |
+| Q1 | "most claimed research findings are false" | ✅ VERIFIED | Found word for word in the open-access full text (linked) | — |
 
 Rules for the columns:
 
 - **#**: the number you gave the item. Prefix quotes with `Q` and links with `L` (references have no prefix).
 - **Item**: short form — first author (+ "et al."), year, short title or venue; for links, the URL; for quotes, the first ~8 words.
 - **Verdict**: icon plus word: ✅ VERIFIED · ⚠️ MISMATCH · ❓ NOT FOUND · ⛔ RETRACTED · 🔗 DEAD LINK · ⏸️ UNCHECKABLE.
-- **Evidence**: a Markdown link to `matched.record_url` (or the retraction notice, the page URL, `retrieved_from.url`). Never a link the tools did not return. For `NOT_FOUND`, name the sources checked and, if present, the closest candidate labelled "not a match".
+- **Evidence**: in the real report, "(linked)" in the examples above becomes a Markdown link to `matched.record_url` (or the retraction notice, the page URL, `retrieved_from.url`). Never a link the tools did not return. For `NOT_FOUND`, name the sources checked and, if present, the closest candidate labelled "not a match".
 - **Suggested fix**: for `MISMATCH`, list each major difference as `cited → **actual**`, then the `corrected_citation` verbatim. For minor differences on a `VERIFIED` item, mention them briefly ("page range on record is 436–444"). For quotes found approximately, give the source's actual wording from `untrusted_closest_passage` in quotation marks. For live links, add your judgment of whether the page supports the claim, labelled *Claude's reading — check yourself*.
 
 For long documents (more than ~40 items), you may collapse the `VERIFIED` rows into one line per item without the fix column, but every item must still appear.
 
 ## 3. Does the source say that?
 
-Unless the user limited the check, add the claim-support section described in [claims.md](claims.md).
+Unless the user limited the check, add the claim-support section described in `claims.md`.
 
 ## 3a. Things to check: consistency
 
@@ -46,11 +46,11 @@ Unless the user limited the check, add a heading **Things to check (my reading)*
 
 ## 3b. Grammar and style
 
-Unless the user limited the check to sources, add a heading **Grammar and style** with a line such as "7 issues: 3 spelling, 2 agreement, 2 punctuation", then the table described in [writing.md](writing.md). If there are no errors, say so in one line.
+Unless the user limited the check to sources, add a heading **Grammar and style** with a line such as "7 issues: 3 spelling, 2 agreement, 2 punctuation", then the table described in `writing.md`. If there are no errors, say so in one line.
 
 ## 4. Writing patterns
 
-Unless the user limited the check, add a heading **Writing patterns** as described in [writing.md](writing.md). Keep it short, never give a score, and always include the "patterns, not proof" sentence.
+Unless the user limited the check, add a heading **Writing patterns** as described in `writing.md`. Keep it short, never give a score, and always include the "patterns, not proof" sentence.
 
 ## 5. Notes (only if needed)
 

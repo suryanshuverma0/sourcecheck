@@ -50,7 +50,7 @@ Read the whole document and list:
 2. **Quotes** — passages in quotation marks that are attributed to a specific source. Note which reference or URL they are attributed to. Paraphrases are not quotes.
 3. **Links** — every `http(s)` URL in the text. Skip `doi.org` links of references you are already checking.
 
-Read [references/extraction.md](references/extraction.md) for citation styles (APA, MLA, Chicago, Vancouver, IEEE, Harvard, legal and web citations) and edge cases.
+Read `references/extraction.md` for citation styles (APA, MLA, Chicago, Vancouver, IEEE, Harvard, legal and web citations) and edge cases.
 
 Tell the user in one line what you found, e.g. "Found 24 references, 3 quotes and 6 links. Checking them now."
 
@@ -65,7 +65,7 @@ If a tool returns an error or `UNCHECKABLE` because a database is down or rate-l
 
 ## Step 3a — Claim support
 
-For the references that came back `VERIFIED`, `MISMATCH` or `RETRACTED` with a `matched.doi`, find the sentences in the body that cite them, and call `check_claim` with the sentence (`claim`) and the DOI (`source`). For cited web pages, pass the URL instead. Check at most 15 claims per run. Take claims with numbers, strong wording ("proves", "most", "always", "causes") and the main argument first, and tell the user if you checked only some. Then follow [references/claims.md](references/claims.md) to judge each one.
+For the references that came back `VERIFIED`, `MISMATCH` or `RETRACTED` with a `matched.doi`, find the sentences in the body that cite them, and call `check_claim` with the sentence (`claim`) and the DOI (`source`). For cited web pages, pass the URL instead. Check at most 15 claims per run. Take claims with numbers, strong wording ("proves", "most", "always", "causes") and the main argument first, and tell the user if you checked only some. Then follow `references/claims.md` to judge each one.
 
 ## Step 3a2 — Consistency (you do this yourself)
 
@@ -79,15 +79,15 @@ Label the whole section as your reading. Don't report style, and don't speculate
 
 ## Step 3b — Grammar and style (you do this yourself)
 
-Proofread the body text (not the reference list). Follow [references/writing.md](references/writing.md): report real errors (spelling, grammar, punctuation, wrong word, agreement, tense), each with its location, the original text and the fix. Do not rewrite the author's voice or report style preferences as errors. Merge in the `mechanical_issues` from `analyze_writing`.
+Proofread the body text (not the reference list). Follow `references/writing.md`: report real errors (spelling, grammar, punctuation, wrong word, agreement, tense), each with its location, the original text and the fix. Do not rewrite the author's voice or report style preferences as errors. Merge in the `mechanical_issues` from `analyze_writing`.
 
 ## Step 3c — AI-writing patterns
 
-Call `analyze_writing` with the document's body `text`. Report only what it returns, following [references/writing.md](references/writing.md). **Never give a percentage, probability or verdict on whether a person or an AI wrote the text**, even if asked. Say that no tool can determine this reliably, and point to the concrete evidence instead: chatbot leftovers, and references or quotes that could not be verified.
+Call `analyze_writing` with the document's body `text`. Report only what it returns, following `references/writing.md`. **Never give a percentage, probability or verdict on whether a person or an AI wrote the text**, even if asked. Say that no tool can determine this reliably, and point to the concrete evidence instead: chatbot leftovers, and references or quotes that could not be verified.
 
 ## Step 4 — Write the report
 
-Follow [references/report.md](references/report.md) exactly: a summary line, the sources table with problems first, then the claim-support, consistency, grammar and writing-pattern sections, then notes. Use the verdict meanings in [references/verdicts.md](references/verdicts.md).
+Follow `references/report.md` exactly: a summary line, the sources table with problems first, then the claim-support, consistency, grammar and writing-pattern sections, then notes. Use the verdict meanings in `references/verdicts.md`.
 
 ## Step 5 — Offer fixes
 
