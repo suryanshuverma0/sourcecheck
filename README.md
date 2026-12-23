@@ -22,6 +22,7 @@
 </p>
 
 <p align="center">
+  <a href="https://sourcecheck-site.vercel.app"><b>Website</b></a> ·
   <a href="#-get-started">Get started</a> ·
   <a href="#-what-it-checks">What it checks</a> ·
   <a href="#-how-to-use-it">How to use it</a> ·
