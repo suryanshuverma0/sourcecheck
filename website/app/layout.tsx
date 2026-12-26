@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 
 const geistSans = Geist({ variable: "--font-geist-sans", subsets: ["latin"] });
@@ -10,7 +11,7 @@ const description =
   "A free Claude plugin that checks whether your references are real, whether cited papers say what you claim, and whether quotes and links are right. Evidence for every finding, no AI score.";
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://sourcecheck-site.vercel.app"),
+  metadataBase: new URL("https://sourcecheck.pages.dev"),
   title,
   description,
   alternates: { canonical: "/" },
@@ -31,7 +32,14 @@ export const viewport: Viewport = { themeColor: "#0b1120" };
 export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={`${geistSans.variable} ${geistMono.variable} antialiased`}>
-      <body className="min-h-full font-sans">{children}</body>
+      <body className="min-h-full font-sans">
+        {children}
+        {/* Launchbase visitor reports. Records nothing until the visitor selects Allow. */}
+        <Script
+          src="https://launchbase-analytics.suryanshuverma42.workers.dev/tracker.js"
+          crossOrigin="anonymous"
+        />
+      </body>
     </html>
   );
 }

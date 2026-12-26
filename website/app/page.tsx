@@ -514,7 +514,7 @@ function Start() {
         <Card>
           <h3 className="mb-1 text-xl font-bold">Claude Code</h3>
           <p className="text-sm text-dim">In your terminal</p>
-          <div className={code}>{INSTALL}<CopyButton text={INSTALL} className={copy} /></div>
+          <div className={code}>{INSTALL}<CopyButton text={INSTALL} className={copy} goal="Copied install command" /></div>
           <p className="mt-3 text-sm text-dim">Then run <b className="text-fg">/sourcecheck thesis.pdf</b>, or just ask Claude to check a file.</p>
         </Card>
       </div>

@@ -31,10 +31,13 @@ export function CopyButton({
   text,
   label = "Copy",
   className = "",
+  goal,
 }: {
   text: string;
   label?: string;
   className?: string;
+  /** Counted as a goal in Launchbase once the text is copied. */
+  goal?: string;
 }) {
   const [copied, setCopied] = useState(false);
   return (
@@ -44,6 +47,7 @@ export function CopyButton({
       onClick={() =>
         navigator.clipboard.writeText(text).then(() => {
           setCopied(true);
+          if (goal) dispatchEvent(new CustomEvent("launchbase:goal", { detail: goal }));
           setTimeout(() => setCopied(false), 1500);
         })
       }
